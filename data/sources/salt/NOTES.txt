@@ -1,0 +1,5 @@
+
+
+[SRP's Stewart Mountain profile](https://www.srpnet.com/grid-water-management/water-management/lakes/stewart-mountain-dam-saguaro-lake) supplied the 583 ft length and 212 ft height for the arch study. [The Bureau of Reclamation's Granite Reef profile](https://www.usbr.gov/projects/index.php?id=165) supplied the 1,128 ft length, 29 ft height and gate counts. Dimensions in the index include auxiliary geometry. Bridge spans, site layouts, gates, structures, livery, people, animals and terrain are stylised original geometry. No engineering, navigation or public access decisions should rely on this collection.
+
+Three.js is included under Three-LICENSE.txt. The collection is a self-contained handoff. No changes were made to the live map.

@@ -1,0 +1,415 @@
+{
+ "1672": {
+  "footprintID": "285f3150-71a6-4be7-a85e-60d753a8300c",
+  "x": 83,
+  "y": -228,
+  "longitude": -112.073107,
+  "latitude": 33.447944
+ },
+ "451": {
+  "footprintID": "726b984b-a973-4450-8ded-90230e1dc5b6",
+  "x": 73,
+  "y": -280,
+  "longitude": -112.073215,
+  "latitude": 33.447475
+ },
+ "1670": {
+  "footprintID": "ae103c65-49e0-447f-9c2c-988d26e630bb",
+  "x": -42,
+  "y": -261,
+  "longitude": -112.074452,
+  "latitude": 33.447647
+ },
+ "1680": {
+  "footprintID": "9914146f-824d-4af0-ae16-d674d61b8b0f",
+  "x": -43,
+  "y": -133,
+  "longitude": -112.074462,
+  "latitude": 33.448801
+ },
+ "1554": {
+  "footprintID": "92d8ddb2-788b-447c-8313-4a24553ca115",
+  "x": -69,
+  "y": 73,
+  "longitude": -112.074742,
+  "latitude": 33.450658
+ },
+ "1536": {
+  "footprintID": "eea01616-0301-4cd0-8730-65f986afe9bb",
+  "x": 76,
+  "y": 194,
+  "longitude": -112.073183,
+  "latitude": 33.451749
+ },
+ "1410": {
+  "footprintID": "e9e96816-1ad1-4a4a-9db3-e6c1ab25f2dd",
+  "x": -289,
+  "y": 96,
+  "longitude": -112.077108,
+  "latitude": 33.450866
+ },
+ "4201": {
+  "footprintID": "403ced68-7f2b-4c3c-9bb2-baacfc2cca7f",
+  "x": 408,
+  "y": 650,
+  "longitude": -112.069612,
+  "latitude": 33.455861
+ },
+ "4199": {
+  "footprintID": "507dd0fc-b90d-4ec5-86cf-5797ac1400b1",
+  "x": 455,
+  "y": 642,
+  "longitude": -112.069107,
+  "latitude": 33.455788
+ },
+ "1527": {
+  "footprintID": "8e4a5367-f988-438a-8a0a-641c485b08ae",
+  "x": 566,
+  "y": 281,
+  "longitude": -112.067913,
+  "latitude": 33.452534
+ },
+ "1531": {
+  "footprintID": "1f2bd6e6-3483-4ae6-8975-3f963bfb9a94",
+  "x": 497,
+  "y": 192,
+  "longitude": -112.068655,
+  "latitude": 33.451731
+ },
+ "4150": {
+  "footprintID": "da2249d1-efdb-4e3a-97a6-269d28abdfa8",
+  "x": -163,
+  "y": 793,
+  "longitude": -112.075753,
+  "latitude": 33.45715
+ },
+ "469": {
+  "footprintID": "3d96c746-0697-4de1-8f1d-5315771e099c",
+  "x": 459,
+  "y": -586,
+  "longitude": -112.069064,
+  "latitude": 33.444716
+ },
+ "447": {
+  "footprintID": "e0581830-2f8a-435b-86f3-fe75acb40ea0",
+  "x": -10,
+  "y": -402,
+  "longitude": -112.074108,
+  "latitude": 33.446375
+ },
+ "452": {
+  "footprintID": "737a71ac-dbf5-4e91-a08d-a915dde804a1",
+  "x": 194,
+  "y": -273,
+  "longitude": -112.071914,
+  "latitude": 33.447539
+ },
+ "1574": {
+  "footprintID": "360820df-5041-4822-9055-936a8aeeaa0d",
+  "x": 75,
+  "y": -43,
+  "longitude": -112.073193,
+  "latitude": 33.449612
+ },
+ "1640": {
+  "footprintID": "fbb6577c-e9c8-45b7-b725-859d4e29fb7c",
+  "x": -403,
+  "y": -125,
+  "longitude": -112.078334,
+  "latitude": 33.448873
+ },
+ "1534": {
+  "footprintID": "25cdd3f7-7b05-471e-83ff-c026241a7168",
+  "x": 290,
+  "y": 202,
+  "longitude": -112.070881,
+  "latitude": 33.451821
+ },
+ "1581": {
+  "footprintID": "cd7f4d09-3085-4a98-ba3c-a1a10edd3c44",
+  "x": -143,
+  "y": -42,
+  "longitude": -112.075538,
+  "latitude": 33.449621
+ },
+ "449": {
+  "footprintID": "f3c30160-691b-47c4-b2b9-fb502ae22dd5",
+  "x": -9,
+  "y": -352,
+  "longitude": -112.074097,
+  "latitude": 33.446826
+ },
+ "1692": {
+  "footprintID": "43c8306a-a9ad-46a7-bff7-ef58d391e5b4",
+  "x": 317,
+  "y": -128,
+  "longitude": -112.070591,
+  "latitude": 33.448846
+ },
+ "4185": {
+  "footprintID": "3f20b708-7eed-4ab2-98e5-761a04ff1832",
+  "x": 548,
+  "y": 811,
+  "longitude": -112.068107,
+  "latitude": 33.457312
+ },
+ "4274": {
+  "footprintID": "e01e4c32-37ab-42e2-8984-d0fd49f57207",
+  "x": 73,
+  "y": 421,
+  "longitude": -112.073215,
+  "latitude": 33.453796
+ },
+ "1522": {
+  "footprintID": "73719069-5961-4a2a-8e96-986410c7c145",
+  "x": 193,
+  "y": 338,
+  "longitude": -112.071925,
+  "latitude": 33.453048
+ },
+ "1649": {
+  "footprintID": "51552ccb-a2d3-40b7-a7d2-29e795e53ad7",
+  "x": -521,
+  "y": -135,
+  "longitude": -112.079603,
+  "latitude": 33.448783
+ },
+ "1561": {
+  "footprintID": "eee1a53a-4f52-49c8-8bd1-d2524034cb45",
+  "x": 307,
+  "y": 105,
+  "longitude": -112.070699,
+  "latitude": 33.450947
+ },
+ "2415": {
+  "footprintID": "e4aa088e-c0f3-46ad-8e0c-ddbe85878ea3",
+  "x": 754,
+  "y": 307,
+  "longitude": -112.065892,
+  "latitude": 33.452768
+ },
+ "1524": {
+  "footprintID": "4fd974ca-772c-4b0f-8c7a-d801f23aaeae",
+  "x": 49,
+  "y": 328,
+  "longitude": -112.073473,
+  "latitude": 33.452957
+ },
+ "1639": {
+  "footprintID": "9b1e81d2-8974-4d18-b76c-418f42d8674c",
+  "x": -266,
+  "y": -108,
+  "longitude": -112.076861,
+  "latitude": 33.449026
+ },
+ "4280": {
+  "footprintID": "8df51153-e5d4-447a-9c83-161bbc03f815",
+  "x": -142,
+  "y": 480,
+  "longitude": -112.075527,
+  "latitude": 33.454328
+ },
+ "1509": {
+  "footprintID": "81efb659-2a46-4bbd-9f77-318f9e4a5456",
+  "x": 202,
+  "y": 293,
+  "longitude": -112.071828,
+  "latitude": 33.452642
+ },
+ "1512": {
+  "footprintID": "fcfcc7f2-7c86-4a7e-8bfd-d920d050f5b2",
+  "x": -142,
+  "y": 286,
+  "longitude": -112.075527,
+  "latitude": 33.452579
+ },
+ "4273": {
+  "footprintID": "5e39b070-7895-47c5-80bb-ae845417c081",
+  "x": 193,
+  "y": 423,
+  "longitude": -112.071925,
+  "latitude": 33.453814
+ },
+ "4270": {
+  "footprintID": "301b80a0-d1f5-4e08-8a7f-c6d37e4147dd",
+  "x": 316,
+  "y": 419,
+  "longitude": -112.070602,
+  "latitude": 33.453778
+ },
+ "4271": {
+  "footprintID": "672a8e19-1116-460c-9745-b55cc8b013f8",
+  "x": 339,
+  "y": 462,
+  "longitude": -112.070354,
+  "latitude": 33.454166
+ },
+ "4277": {
+  "footprintID": "353e204f-5cc3-43ee-a6db-3c3642401c38",
+  "x": -46,
+  "y": 472,
+  "longitude": -112.074495,
+  "latitude": 33.454256
+ },
+ "1507": {
+  "footprintID": "ff7ebbf8-d09c-4abc-8f45-85d07463ba9a",
+  "x": 103,
+  "y": 238,
+  "longitude": -112.072892,
+  "latitude": 33.452146
+ },
+ "1508": {
+  "footprintID": "986f3033-f81a-4704-8298-db382ffd8634",
+  "x": 56,
+  "y": 237,
+  "longitude": -112.073398,
+  "latitude": 33.452137
+ },
+ "1529": {
+  "footprintID": "79621743-6081-401d-83b6-40eda0087663",
+  "x": 315,
+  "y": 246,
+  "longitude": -112.070613,
+  "latitude": 33.452218
+ },
+ "1537": {
+  "footprintID": "ce344164-a40d-41e8-8968-ed45a3d155a2",
+  "x": -29,
+  "y": 215,
+  "longitude": -112.074312,
+  "latitude": 33.451939
+ },
+ "1538": {
+  "footprintID": "7e22c278-164c-426a-a72d-ba0de8f37575",
+  "x": -78,
+  "y": 216,
+  "longitude": -112.074839,
+  "latitude": 33.451948
+ },
+ "1548": {
+  "footprintID": "c121eb0c-4fd1-4fef-ac7b-1788a62a518a",
+  "x": -20,
+  "y": 125,
+  "longitude": -112.074215,
+  "latitude": 33.451127
+ },
+ "1550": {
+  "footprintID": "7393b670-2a52-47ed-9fa8-afb0b4860678",
+  "x": -148,
+  "y": 98,
+  "longitude": -112.075592,
+  "latitude": 33.450884
+ },
+ "1593": {
+  "footprintID": "fdb34f82-849a-4702-95b2-5ee2ece8adcb",
+  "x": 194,
+  "y": -16,
+  "longitude": -112.071914,
+  "latitude": 33.449856
+ },
+ "1596": {
+  "footprintID": "23980449-8142-474a-b724-ee93a41ea6df",
+  "x": 49,
+  "y": 8,
+  "longitude": -112.073473,
+  "latitude": 33.450072
+ },
+ "1567": {
+  "footprintID": "1628b5be-834e-4c64-b5de-3031556e1042",
+  "x": 426,
+  "y": 84,
+  "longitude": -112.069419,
+  "latitude": 33.450757
+ },
+ "1665": {
+  "footprintID": "66bffd72-33f6-4148-a2dc-eb12537b2314",
+  "x": -599,
+  "y": -258,
+  "longitude": -112.080442,
+  "latitude": 33.447674
+ },
+ "1666": {
+  "footprintID": "2588eec8-f701-493a-aa61-75ff5b977ba3",
+  "x": -287,
+  "y": -238,
+  "longitude": -112.077086,
+  "latitude": 33.447854
+ },
+ "1668": {
+  "footprintID": "18cde516-fb9a-4802-9bff-e4d2f22085c7",
+  "x": -164,
+  "y": -254,
+  "longitude": -112.075764,
+  "latitude": 33.44771
+ },
+ "4232": {
+  "footprintID": "5b4d9509-2957-428a-b177-b55e6d6a2acb",
+  "x": -47,
+  "y": 583,
+  "longitude": -112.074505,
+  "latitude": 33.455257
+ },
+ "450": {
+  "footprintID": "731217f8-2415-4883-9b04-a00160af9e73",
+  "x": -68,
+  "y": -352,
+  "longitude": -112.074731,
+  "latitude": 33.446826
+ },
+ "1747": {
+  "footprintID": "fa06897e-522d-4c8b-872c-bb21af3a3484",
+  "x": 697,
+  "y": -140,
+  "longitude": -112.066505,
+  "latitude": 33.448738
+ },
+ "1569": {
+  "footprintID": "1787e948-ba5e-43fd-978d-fbd2cc1129c8",
+  "x": 473,
+  "y": -70,
+  "longitude": -112.068913,
+  "latitude": 33.449369
+ },
+ "1572": {
+  "footprintID": "08da02eb-0253-469b-a9d9-2147b3f2aa14",
+  "x": 309,
+  "y": -28,
+  "longitude": -112.070677,
+  "latitude": 33.449748
+ },
+ "460": {
+  "footprintID": "4b74d6e8-fc55-47c7-bc1a-0cbc9c9e08ea",
+  "x": 503,
+  "y": -296,
+  "longitude": -112.068591,
+  "latitude": 33.447331
+ },
+ "1557": {
+  "footprintID": "8ac26dea-8979-4883-b29c-f27c754412cb",
+  "x": 75,
+  "y": 96,
+  "longitude": -112.073193,
+  "latitude": 33.450866
+ },
+ "1642": {
+  "footprintID": "b1eb2e24-a77a-427b-8254-c6498c2bd0d2",
+  "x": -288,
+  "y": -134,
+  "longitude": -112.077097,
+  "latitude": 33.448792
+ },
+ "465": {
+  "footprintID": "f3aa570a-81f3-4d52-8eaa-1dca0cc8041f",
+  "x": 241,
+  "y": -449,
+  "longitude": -112.071408,
+  "latitude": 33.445952
+ },
+ "795": {
+  "footprintID": "db8b2f1b-e72a-4ddd-95fe-157f5c7949d7",
+  "x": 662,
+  "y": -511,
+  "longitude": -112.066881,
+  "latitude": 33.445393
+ }
+}

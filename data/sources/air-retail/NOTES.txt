@@ -1,0 +1,78 @@
+LIVING PHOENIX    /    AIRFIELDS AND MALLS
+December 2026    •    Valley edition
+
+Extract the entire archive. Open INDEX.html, keeping the Catalogue and Models folders beside it. The catalogue runs offline. Type an airport code, model ID, city or name. Drag to orbit, scroll to zoom and choose Top to check the layout. Switch off Site, Parking or other layers to inspect individual details. The Buildings button also switches its windows, doors, trim and rooftop equipment. Save GLB always exports the full model. The viewer needs WebGL 2 and DecompressionStream for interactive display. The still previews and model links remain available without WebGL.
+
+SCOPE
+
+This is an expansion for Living Phoenix. It covers the local map extract between 33.088 and 33.930 north, 112.720 and 111.400 west. It is a visual collection. Names and facility status follow map records and can be incomplete or out of date. Do not use it for navigation or flight planning.
+
+The 1,297 GLBs break down as follows.
+
+AVIATION    163
+  25 named fields and airparks
+  11 additional strips with descriptive labels
+  18 heliports
+  93 separate helipad sites or groups
+   9 former or historic sites with mapped geometry
+   7 model flying or small practice sites
+
+The Airfields filter selects the 25 fields and 11 strips. All aviation also shows the other groups. The inventory includes public, private and military sites. It does not establish that a runway is active or accessible. Several line segments can describe one runway. Adjacent segments are grouped for rendering. The descriptive IDs of unnamed strips are derived from map records. Sun City Airfield (historical) and McGill Ultralight Field were point records without usable strip geometry and are recorded only in Data/Coverage.csv. Two Rittenhouse records resolve to one heliport. Three model flying sites have illustrative strips placed inside their mapped areas. Helipad elevations require alignment to the ground or host roof.
+
+RETAIL    1,134
+    9 malls
+    3 outlet centers
+  133 large or open-air retail centers
+  457 shopping plazas
+    8 mall-tagged sites requiring review
+  523 unnamed retail clusters requiring review
+    1 concept for The Switchyard
+
+Malls & major centers shows the first three groups. Use the category menu to isolate the individual groups. Retail classification is interpretive. It uses mapped names, use, footprint counts and area. The 145 major sites include enclosed malls, outlets and open-air centers. Some large sites contain other uses. The wider retail set intentionally includes plazas, smaller commercial complexes and unconfirmed candidates. A retail tag alone cannot establish tenancy, ownership or operating status.
+
+The primary inventory reconciles the local OpenStreetMap mall and shopping center tags with larger retail land parcels, retaining aliases and grouping nested buildings. The additional candidates generally require four or more substantial footprints totaling at least 2,800 square metres in a retail area. Ordinary single stores and automotive sites are outside the intended scope. Named places sometimes span more than one parcel. The Paradise Valley redevelopment has an approximate study boundary and some of the data may predate redevelopment. The Switchyard is a separate unplaced illustration using the project's stated mix of retail and residential uses, without a reliable footprint in the extract. No point is included for it in Placement.geojson. This is not a comprehensive commercial directory.
+
+FILES AND PLACEMENT
+
+Model-Index.csv             Searchable index with positions, overlaps, layers and SHA-256 hashes
+Data/Models.json            GLB manifest, individual roof sources and height basis
+Data/Placement.geojson      Model origins in longitude, latitude order for 1,296 files
+Data/Coverage.csv            Source aerodromes, runway segments, heliports and mall tags
+Data/Ground.geojson.gz       Ground and aviation features for terrain alignment, including inferred layouts
+Data/Building-ranges.json    Triangle counts for each building in each architectural layer
+Bake/                       Optional native building subset and integration notes
+Source/                     Generator, derived geographic data and packing helper
+
+Models use metres, Y up, X east and Z south. The JSON at property lists latitude before longitude. For Living Phoenix the transform is [x, terrainHeight, -north] at unit scale, without rotation. A model origin is a placement reference, not a public entrance. Preserve vertex colors and double-sided materials. Check local ground elevation at every building on a wide site. The full GLBs have flat bases. Reuse the existing terrain and ground features in the city, with Ground.geojson.gz available for matching paths to terrain. Large airport GLBs exceed the single-landmark coordinate range.
+
+The 680 models in Review separately include existing landmark overlaps, unlabelled retail, secondary air facilities, point-based layouts and concepts. Existing landmarks take precedence in the native selection. The Sky Harbor model includes the previously modelled control tower in a separate layer. Other buildings on overlapping sites are independent massing versions. Do not stack them over the existing landmarks. No aircraft, vehicles or moving traffic are included.
+
+Building footprints use Overture Maps, including OpenStreetMap contributions. USGS 3DEP 2020 roof measurements inform 13,489 of the 14,418 structural components, which include shelters, parking structures and six illustrative concept blocks. Other heights use source attributes or estimates. Aerial roof colors use 2025 USDA NAIP samples where available. Doors, glazing, equipment, landscaping, runway paint, widths where missing, parking stripes and other details are stylized. A site can be missing buildings or contain neighboring structures. The ground file records source features, not individual generated markings.
+
+REBUILD
+
+Use a new working folder with Python 3.12, NumPy, Shapely 2.1 or newer and mapbox-earcut. Run python3 /path/to/Source/build.py, optionally followed by one or more IDs such as AF-PHX and ML-936201788w. Keep Inputs.jsonl.gz beside the script. It reproduces the selected GLBs and metadata rows. The viewer and rendered thumbnails are static deliverables. The source records include building geometry, sampled colors and heights, surface features and local anchors.
+
+CREDITS
+
+Derived geographic data and geometry are provided under ODbL 1.0. Retain attribution and the corresponding derived data on redistribution. Source/Inputs.jsonl.gz supplies the model inputs. Three.js is bundled under its MIT license in Catalogue/THREE-LICENSE.txt. The existing Sky Harbor tower geometry comes from the Living Phoenix and Next Lab landmark collection. No additional license is asserted for the original landmark model.
+
+© OpenStreetMap contributors, Geofabrik Arizona extract
+https://www.openstreetmap.org/copyright
+https://download.geofabrik.de/north-america/us/arizona.html
+© Overture Maps Foundation, including OpenStreetMap, Microsoft ML Buildings and Esri Community Maps
+https://overturemaps.org/attribution/
+https://opendatacommons.org/licenses/odbl/1-0/
+USGS 3DEP, AZ Maricopa Pinal 2020
+https://registry.opendata.aws/usgs-lidar/
+USDA NAIP 2025 aerial color sampling
+https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip
+Living Phoenix city configuration, area labels, tree records, local geographic extracts and roof sampling routines
+https://github.com/munnerley/living-phoenix
+Airport naming and context
+https://azdot.gov/planning/airport-development/airports
+https://www.phoenix.gov/administration/departments/aviation.html
+Retail context
+https://www.switchyardaz.com/
+https://mesariverview.shopkimco.com/visit
+https://thepavilionsattalkingstick.com/

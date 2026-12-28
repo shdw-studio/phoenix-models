@@ -1,0 +1,19 @@
+© OpenStreetMap contributors, Arizona extract dated 22 December 2026, via Geofabrik
+https://www.openstreetmap.org/copyright
+https://download.geofabrik.de/north-america/us/arizona.html
+© Overture Maps Foundation, including OpenStreetMap contributors, Microsoft and Esri
+https://docs.overturemaps.org/attribution/
+Map databases and derived boundary data are subject to the Open Database License 1.0
+https://opendatacommons.org/licenses/odbl/1-0/
+USGS 3DEP AZ Maricopa Pinal 2020 and the Living Phoenix elevation grid
+https://registry.opendata.aws/usgs-lidar/
+USDA National Agriculture Imagery Program, Arizona 2025 via AZGeo
+https://enterprise.azgeo.az.gov/image/rest/services/naip/naip2025/ImageServer
+Living Phoenix map snapshot, tree detections, survey records, area boundaries and landmark models
+Three.js under the MIT license. See Catalogue/THREE-LICENSE.txt.
+
+Additional site identification
+https://www.maricopacountyparks.net/park-locator/adobe-dam-regional-park/park-activities/golf/
+https://the500club.com/contact-us/
+https://www.coppercanyongolfclub.com/about/
+https://homeladder.com/former-ahwatukee-golf-course-could-become-573-new-homes/

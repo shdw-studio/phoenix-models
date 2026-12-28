@@ -1,0 +1,3145 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mountain America Stadium",
+        "model": "base/new/Mountain-America-Stadium.glb",
+        "asu_number": "059",
+        "abbr": "MAS",
+        "facility_height_ft": 126.5,
+        "rotation_ccw": -13,
+        "scene_x": 23.392,
+        "scene_z": -547.217
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93249849,
+          33.4266338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Desert Financial Arena",
+        "model": "base/new/Desert-Financial-Arena.glb",
+        "asu_number": "069",
+        "abbr": "DFA",
+        "facility_height_ft": 67,
+        "rotation_ccw": 0,
+        "scene_x": 163.327,
+        "scene_z": -310.811
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93099391,
+          33.42450232
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mullett Arena",
+        "model": "base/new/Mullett-Arena.glb",
+        "asu_number": "185",
+        "abbr": "MA",
+        "facility_height_ft": 72,
+        "rotation_ccw": 0,
+        "scene_x": 397.671,
+        "scene_z": -553.924
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92847425,
+          33.42669427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Creativity Commons",
+        "model": "base/new/Creativity-Commons.glb",
+        "asu_number": "136",
+        "abbr": "CRTVC",
+        "facility_height_ft": 76.67,
+        "rotation_ccw": 0,
+        "scene_x": 33.55,
+        "scene_z": 428.911
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93238927,
+          33.41783287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hayden Library",
+        "model": "base/new/Hayden-Library.glb",
+        "asu_number": "010",
+        "abbr": "LIB",
+        "facility_height_ft": 49.83,
+        "rotation_ccw": -90,
+        "scene_x": -195.211,
+        "scene_z": 297.988
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93484891,
+          33.41901329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Memorial Union",
+        "model": "base/new/Memorial-Union.glb",
+        "asu_number": "035",
+        "abbr": "MU",
+        "facility_height_ft": 50.67,
+        "rotation_ccw": 90,
+        "scene_x": -148.933,
+        "scene_z": 444.506
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93435133,
+          33.41769226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Student Pavilion",
+        "model": "base/new/Student-Pavilion.glb",
+        "asu_number": "169",
+        "abbr": "STPV",
+        "facility_height_ft": 72.33,
+        "rotation_ccw": 0,
+        "scene_x": -91.76,
+        "scene_z": 341.182
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9337366,
+          33.41862385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Walton Center for Planetary Health",
+        "model": "base/new/Walton-Center.glb",
+        "asu_number": "079",
+        "abbr": "WCPH",
+        "facility_height_ft": 110,
+        "rotation_ccw": 0,
+        "scene_x": 517.429,
+        "scene_z": 32.056
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92718661,
+          33.42141098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Biodesign Institute C",
+        "model": "base/new/Biodesign-C.glb",
+        "asu_number": "104C",
+        "abbr": "BDC",
+        "facility_height_ft": 95,
+        "rotation_ccw": 6,
+        "scene_x": 502.206,
+        "scene_z": 190.541
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92735029,
+          33.41998205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lattie F. Coor Hall",
+        "model": "base/new/Coor-Hall.glb",
+        "asu_number": "065",
+        "abbr": "COOR",
+        "facility_height_ft": 112,
+        "rotation_ccw": 0,
+        "scene_x": -422.664,
+        "scene_z": 260.428
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93729448,
+          33.41935194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Manzanita Hall",
+        "model": "base/new/Manzanita-Hall.glb",
+        "asu_number": "061",
+        "abbr": "MANZH",
+        "facility_height_ft": 163.25,
+        "rotation_ccw": 0,
+        "scene_x": 250.303,
+        "scene_z": -85.031
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93005875,
+          33.42246665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "ASU Art Museum \u00b7 Nelson Fine Arts Center",
+        "model": "base/new/Nelson-Fine-Arts-Center.glb",
+        "asu_number": "048",
+        "abbr": "FAC",
+        "facility_height_ft": 98,
+        "rotation_ccw": 0,
+        "scene_x": -522.313,
+        "scene_z": 339.547
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9383659,
+          33.41863859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "ASU Gammage",
+        "model": "base/existing/ASU-Gammage.glb",
+        "asu_number": "001",
+        "abbr": "GGMA",
+        "facility_height_ft": 85.08,
+        "rotation_ccw": 0,
+        "scene_x": -472.306,
+        "scene_z": 587.158
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93782823,
+          33.41640609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Old Main",
+        "model": "base/existing/ASU-Old-Main.glb",
+        "asu_number": "032",
+        "abbr": "MAIN",
+        "facility_height_ft": 66,
+        "rotation_ccw": 0,
+        "scene_x": -114.871,
+        "scene_z": 128.943
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93398509,
+          33.42053743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Carson Student Athlete Center",
+        "model": "additions/059B-Carson-Student-Athlete-Center.glb",
+        "asu_number": "059B",
+        "abbr": "CSAC",
+        "facility_height_ft": 97.67,
+        "rotation_ccw": -13,
+        "scene_x": -16.87,
+        "scene_z": -403.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9329314,
+          33.42533896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Locker Annex",
+        "model": "additions/185A-Locker-Annex.glb",
+        "asu_number": "185A",
+        "abbr": "185A",
+        "facility_height_ft": null,
+        "rotation_ccw": 0,
+        "scene_x": 440.29,
+        "scene_z": -609.08
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92801605,
+          33.4271375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Packard Drive Parking Structure",
+        "model": "additions/P07-Packard-Drive-Parking-Structure.glb",
+        "asu_number": "P07",
+        "abbr": "PS7",
+        "facility_height_ft": 57.09,
+        "rotation_ccw": 0,
+        "scene_x": 375.72,
+        "scene_z": -419.36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92871023,
+          33.42548101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Whiteman Tennis Center",
+        "model": "additions/096-Whiteman-Tennis-Center.glb",
+        "asu_number": "096",
+        "abbr": "WTC",
+        "facility_height_ft": 22.01,
+        "rotation_ccw": 0,
+        "scene_x": 478.4,
+        "scene_z": -395.07
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92760625,
+          33.42526198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Robson Family Player Facility",
+        "model": "additions/096A-Robson-Family-Player-Facility.glb",
+        "asu_number": "096A",
+        "abbr": "RFPF",
+        "facility_height_ft": 20.01,
+        "rotation_ccw": 0,
+        "scene_x": 473.92,
+        "scene_z": -345.82
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9276544,
+          33.42481798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "University Towers",
+        "model": "additions/142-University-Towers.glb",
+        "asu_number": "142",
+        "abbr": "UNIVT",
+        "facility_height_ft": 77,
+        "rotation_ccw": 0,
+        "scene_x": -298.31,
+        "scene_z": -382.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93595741,
+          33.42514506
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "University Towers Parking Structure (Towers)",
+        "model": "additions/P06-University-Towers-Parking-Structure-Towers.glb",
+        "asu_number": "P06",
+        "abbr": "PS6",
+        "facility_height_ft": 34.32,
+        "rotation_ccw": 0,
+        "scene_x": -310.88,
+        "scene_z": -335.21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93609253,
+          33.42472229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stadium Parking Structure (Veterans Way)",
+        "model": "additions/P05-Stadium-Parking-Structure-Veterans-Way.glb",
+        "asu_number": "P05",
+        "abbr": "PS5",
+        "facility_height_ft": 37.01,
+        "rotation_ccw": 0,
+        "scene_x": -22.25,
+        "scene_z": -279.78
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932914,
+          33.42411433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mona Plummer Aquatic Complex",
+        "model": "additions/071-Mona-Plummer-Aquatic-Complex.glb",
+        "asu_number": "071",
+        "abbr": "AQUAT",
+        "facility_height_ft": 35.17,
+        "rotation_ccw": 0,
+        "scene_x": -124.38,
+        "scene_z": -248.05
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93408728,
+          33.4239365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Annex",
+        "model": "additions/060-The-Annex.glb",
+        "asu_number": "060",
+        "abbr": "ANX",
+        "facility_height_ft": 15.75,
+        "rotation_ccw": 0,
+        "scene_x": -178.14,
+        "scene_z": -238.15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93471911,
+          33.42384719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Northern Chiller Plant",
+        "model": "additions/181-Northern-Chiller-Plant.glb",
+        "asu_number": "181",
+        "abbr": "NCP",
+        "facility_height_ft": 50,
+        "rotation_ccw": 0,
+        "scene_x": 67.72,
+        "scene_z": -224.65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9320219,
+          33.4237255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bank of America at the Brickyard",
+        "model": "additions/R10A-Bank-of-America-at-the-Brickyard.glb",
+        "asu_number": "R10A",
+        "abbr": "BYENG",
+        "facility_height_ft": 96.16,
+        "rotation_ccw": 0,
+        "scene_x": -627.47,
+        "scene_z": -211.11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9394965,
+          33.42360339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Artisan Court at the Brickyard",
+        "model": "additions/R10B-Artisan-Court-at-the-Brickyard.glb",
+        "asu_number": "R10B",
+        "abbr": "BYAC",
+        "facility_height_ft": 35.01,
+        "rotation_ccw": 0,
+        "scene_x": -572.21,
+        "scene_z": -193.32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93889167,
+          33.42348805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Orchidhouse at the Brickyard",
+        "model": "additions/R10C-Orchidhouse-at-the-Brickyard.glb",
+        "asu_number": "R10C",
+        "abbr": "BYOH",
+        "facility_height_ft": 106.33,
+        "rotation_ccw": 0,
+        "scene_x": -552.99,
+        "scene_z": -265.05
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93871725,
+          33.42400857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Helmick Center",
+        "model": "additions/178-Helmick-Center.glb",
+        "asu_number": "178",
+        "abbr": "HLMK",
+        "facility_height_ft": 88.68,
+        "rotation_ccw": 0,
+        "scene_x": -266.19,
+        "scene_z": -202.86
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93561206,
+          33.42352903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Harrington-Birchett House",
+        "model": "additions/141A-Harrington-Birchett-House.glb",
+        "asu_number": "141A",
+        "abbr": "HBH",
+        "facility_height_ft": null,
+        "rotation_ccw": 0,
+        "scene_x": -343.17,
+        "scene_z": -200.32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93643978,
+          33.42350609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tooker House A",
+        "model": "additions/162A-Tooker-House-A.glb",
+        "asu_number": "162A",
+        "abbr": "TKRHA",
+        "facility_height_ft": 80.74,
+        "rotation_ccw": 0,
+        "scene_x": -61.97,
+        "scene_z": -195.49
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93330873,
+          33.4233544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tooker House B",
+        "model": "additions/162B-Tooker-House-B.glb",
+        "asu_number": "162B",
+        "abbr": "TKRHB",
+        "facility_height_ft": 80.74,
+        "rotation_ccw": 0,
+        "scene_x": -50.83,
+        "scene_z": -152.88
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93283419,
+          33.42317759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tooker House Dining",
+        "model": "additions/162D-Tooker-House-Dining.glb",
+        "asu_number": "162D",
+        "abbr": "TKRHD",
+        "facility_height_ft": 29.99,
+        "rotation_ccw": 0,
+        "scene_x": 40.23,
+        "scene_z": -191.59
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93228521,
+          33.42322902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tooker House C",
+        "model": "additions/162C-Tooker-House-C.glb",
+        "asu_number": "162C",
+        "abbr": "TKRHC",
+        "facility_height_ft": 80.74,
+        "rotation_ccw": 0,
+        "scene_x": 39.6,
+        "scene_z": -153.34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9323565,
+          33.42301946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fulton Center Parking Structure",
+        "model": "additions/RP01-Fulton-Center-Parking-Structure.glb",
+        "asu_number": "RP01",
+        "abbr": "RP01",
+        "facility_height_ft": 44.32,
+        "rotation_ccw": 0,
+        "scene_x": -155.94,
+        "scene_z": -142.62
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93429766,
+          33.42300388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fulton Center",
+        "model": "additions/R11-Fulton-Center.glb",
+        "asu_number": "R11",
+        "abbr": "FULTN",
+        "facility_height_ft": 89.99,
+        "rotation_ccw": 0,
+        "scene_x": -158.48,
+        "scene_z": -66.94
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93445396,
+          33.42225845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "777 Tower at Novus",
+        "model": "additions/R99-777-Tower-at-Novus.glb",
+        "asu_number": "R99",
+        "abbr": "NVS1",
+        "facility_height_ft": null,
+        "rotation_ccw": 0,
+        "scene_x": 531.94,
+        "scene_z": -140.78
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9270306,
+          33.42296934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Novus Parking Structure",
+        "model": "additions/P08-Novus-Parking-Structure.glb",
+        "asu_number": "P08",
+        "abbr": "PS8",
+        "facility_height_ft": null,
+        "rotation_ccw": 0,
+        "scene_x": 392.21,
+        "scene_z": -150.44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92856521,
+          33.42286705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Pablo Residence Hall",
+        "model": "additions/151-San-Pablo-Residence-Hall.glb",
+        "asu_number": "151",
+        "abbr": "PABLO",
+        "facility_height_ft": 34.09,
+        "rotation_ccw": 0,
+        "scene_x": 138.87,
+        "scene_z": -139.43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93129987,
+          33.42285798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Manzy Cafe",
+        "model": "additions/103-Manzy-Cafe.glb",
+        "asu_number": "103",
+        "abbr": "MANZY",
+        "facility_height_ft": 16.01,
+        "rotation_ccw": 0,
+        "scene_x": 201.18,
+        "scene_z": -125.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93058691,
+          33.42282881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Pablo Residence Hall (Classroom)",
+        "model": "additions/151A-San-Pablo-Residence-Hall-Classroom.glb",
+        "asu_number": "151A",
+        "abbr": "PABLO",
+        "facility_height_ft": 16.17,
+        "rotation_ccw": 0,
+        "scene_x": 131.21,
+        "scene_z": -76.96
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93133926,
+          33.42243894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Palo Verde East (F)",
+        "model": "additions/051F-Palo-Verde-East-F.glb",
+        "asu_number": "051F",
+        "abbr": "PVE",
+        "facility_height_ft": 77.49,
+        "rotation_ccw": 0,
+        "scene_x": 66.07,
+        "scene_z": -85
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93203967,
+          33.42249344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Palo Verde West (G)",
+        "model": "additions/051G-Palo-Verde-West-G.glb",
+        "asu_number": "051G",
+        "abbr": "PVW",
+        "facility_height_ft": 77.49,
+        "rotation_ccw": 0,
+        "scene_x": -77.9,
+        "scene_z": -82.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9335876,
+          33.422479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "ASU at Mirabella",
+        "model": "additions/R78-ASU-at-Mirabella.glb",
+        "asu_number": "R78",
+        "abbr": "MRBLA",
+        "facility_height_ft": null,
+        "rotation_ccw": 0,
+        "scene_x": -543.82,
+        "scene_z": 59.83
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93859715,
+          33.42124174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Design North",
+        "model": "additions/127-Design-North.glb",
+        "asu_number": "127",
+        "abbr": "CDN",
+        "facility_height_ft": 59.68,
+        "rotation_ccw": 0,
+        "scene_x": -401.53,
+        "scene_z": 20.52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93706729,
+          33.4214429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Design South",
+        "model": "additions/088-Design-South.glb",
+        "asu_number": "088",
+        "abbr": "CDS",
+        "facility_height_ft": 50.98,
+        "rotation_ccw": 0,
+        "scene_x": -402.77,
+        "scene_z": 71.46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93708059,
+          33.4210106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Art Warehouse",
+        "model": "additions/094-Art-Warehouse.glb",
+        "asu_number": "094",
+        "abbr": "ARWH",
+        "facility_height_ft": 14.5,
+        "rotation_ccw": 0,
+        "scene_x": -477.81,
+        "scene_z": 85.42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93780139,
+          33.42092988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Center for Family Studies",
+        "model": "additions/017-Center-for-Family-Studies.glb",
+        "asu_number": "017",
+        "abbr": "CFS",
+        "facility_height_ft": 27,
+        "rotation_ccw": 0,
+        "scene_x": -328.76,
+        "scene_z": 75.15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93628479,
+          33.42102243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cowden Family Resources Bldg.",
+        "model": "additions/016-Cowden-Family-Resources-Bldg.glb",
+        "asu_number": "016",
+        "abbr": "COWDN",
+        "facility_height_ft": 37.34,
+        "rotation_ccw": 0,
+        "scene_x": -262.44,
+        "scene_z": 75.96
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93557179,
+          33.42103313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Interdisciplinary Science and Technology Building 10",
+        "model": "additions/007-Interdisciplinary-Science-and-Technology-Building-10.glb",
+        "asu_number": "007",
+        "abbr": "ISTBX",
+        "facility_height_ft": 49.51,
+        "rotation_ccw": 0,
+        "scene_x": -238.48,
+        "scene_z": 21.84
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93531418,
+          33.4215031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Durham Hall",
+        "model": "additions/012-Durham-Hall.glb",
+        "asu_number": "012",
+        "abbr": "DH",
+        "facility_height_ft": 87.01,
+        "rotation_ccw": 0,
+        "scene_x": -165.65,
+        "scene_z": 82.46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93453106,
+          33.42092045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "University Club",
+        "model": "additions/011-University-Club.glb",
+        "asu_number": "011",
+        "abbr": "UCLUB",
+        "facility_height_ft": 45.67,
+        "rotation_ccw": 0,
+        "scene_x": -73.63,
+        "scene_z": 88.07
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9335417,
+          33.42095106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Health Service",
+        "model": "additions/025-Health-Service.glb",
+        "asu_number": "025",
+        "abbr": "HSB",
+        "facility_height_ft": 23,
+        "rotation_ccw": 0,
+        "scene_x": -34.39,
+        "scene_z": 39.47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93301228,
+          33.42134409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Piper Writers House",
+        "model": "additions/042-Piper-Writers-House.glb",
+        "asu_number": "042",
+        "abbr": "PWH",
+        "facility_height_ft": 31,
+        "rotation_ccw": 0,
+        "scene_x": -26.15,
+        "scene_z": 129.42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93303121,
+          33.42053316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "School of Human Evolution and Social Change",
+        "model": "additions/004-School-of-Human-Evolution-and-Social-Change.glb",
+        "asu_number": "004",
+        "abbr": "SHESC",
+        "facility_height_ft": 54.33,
+        "rotation_ccw": 0,
+        "scene_x": -254.54,
+        "scene_z": 124.91
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93548681,
+          33.42057379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lyceum Theatre",
+        "model": "additions/027-Lyceum-Theatre.glb",
+        "asu_number": "027",
+        "abbr": "LYC",
+        "facility_height_ft": 66.99,
+        "rotation_ccw": 0,
+        "scene_x": -339.12,
+        "scene_z": 129.77
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93639621,
+          33.42052998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Art Bldg.",
+        "model": "additions/087-Art-Bldg.glb",
+        "asu_number": "087",
+        "abbr": "ART",
+        "facility_height_ft": 64.67,
+        "rotation_ccw": 0,
+        "scene_x": -431,
+        "scene_z": 128.97
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93733031,
+          33.42049207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Neeb Hall",
+        "model": "additions/086-Neeb-Hall.glb",
+        "asu_number": "086",
+        "abbr": "NEEB",
+        "facility_height_ft": 27.99,
+        "rotation_ccw": 0,
+        "scene_x": -384.53,
+        "scene_z": 146.76
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9368952,
+          33.42031369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Myrtle Avenue Parking Structure",
+        "model": "additions/P03-Myrtle-Avenue-Parking-Structure.glb",
+        "asu_number": "P03",
+        "abbr": "PS3",
+        "facility_height_ft": 56.99,
+        "rotation_ccw": 0,
+        "scene_x": -474.51,
+        "scene_z": 175.73
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93776587,
+          33.42018775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Matthews Hall",
+        "model": "additions/033-Matthews-Hall.glb",
+        "asu_number": "033",
+        "abbr": "MHALL",
+        "facility_height_ft": 27.99,
+        "rotation_ccw": 0,
+        "scene_x": -313.02,
+        "scene_z": 173.29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93611562,
+          33.42011058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Matthews Center",
+        "model": "additions/034-Matthews-Center.glb",
+        "asu_number": "034",
+        "abbr": "MCENT",
+        "facility_height_ft": 66.99,
+        "rotation_ccw": 0,
+        "scene_x": -252.94,
+        "scene_z": 201.46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93546958,
+          33.41992865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Social Sciences Bldg.",
+        "model": "additions/005-Social-Sciences-Bldg.glb",
+        "asu_number": "005",
+        "abbr": "SS",
+        "facility_height_ft": 45.34,
+        "rotation_ccw": 0,
+        "scene_x": -161,
+        "scene_z": 197.03
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93448111,
+          33.41992354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mill Avenue Student Housing",
+        "model": "additions/189-Mill-Avenue-Student-Housing.glb",
+        "asu_number": "189",
+        "abbr": "MASH",
+        "facility_height_ft": 87.01,
+        "rotation_ccw": 0,
+        "scene_x": -538.08,
+        "scene_z": 196.82
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93853543,
+          33.41988939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "University Gateway Building",
+        "model": "additions/188-University-Gateway-Building.glb",
+        "asu_number": "188",
+        "abbr": "UGB",
+        "facility_height_ft": null,
+        "rotation_ccw": 0,
+        "scene_x": -615.54,
+        "scene_z": 213.06
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93960486,
+          33.41977905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stauffer Communication Arts A",
+        "model": "additions/024A-Stauffer-Communication-Arts-A.glb",
+        "asu_number": "024A",
+        "abbr": "STAUF",
+        "facility_height_ft": 51.25,
+        "rotation_ccw": 0,
+        "scene_x": -381.37,
+        "scene_z": 202.44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93685052,
+          33.41987479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stauffer Communication Arts B",
+        "model": "additions/024B-Stauffer-Communication-Arts-B.glb",
+        "asu_number": "024B",
+        "abbr": "STAUF",
+        "facility_height_ft": 27.49,
+        "rotation_ccw": 0,
+        "scene_x": -419.52,
+        "scene_z": 203.85
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93723919,
+          33.41982596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "McClintock Hall",
+        "model": "additions/028-McClintock-Hall.glb",
+        "asu_number": "028",
+        "abbr": "MCL",
+        "facility_height_ft": 32.51,
+        "rotation_ccw": 0,
+        "scene_x": -310.33,
+        "scene_z": 218.11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9360867,
+          33.41969738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "West Hall",
+        "model": "additions/049-West-Hall.glb",
+        "asu_number": "049",
+        "abbr": "WHALL",
+        "facility_height_ft": 25.98,
+        "rotation_ccw": 0,
+        "scene_x": -284.77,
+        "scene_z": 288.57
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93581189,
+          33.4190982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dixie Gammage Hall",
+        "model": "additions/009-Dixie-Gammage-Hall.glb",
+        "asu_number": "009",
+        "abbr": "GHALL",
+        "facility_height_ft": 25.98,
+        "rotation_ccw": 0,
+        "scene_x": -319.04,
+        "scene_z": 288.86
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9361803,
+          33.41909558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Payne Hall",
+        "model": "additions/006B-Payne-Hall.glb",
+        "asu_number": "006B",
+        "abbr": "EDB",
+        "facility_height_ft": 68.5,
+        "rotation_ccw": 0,
+        "scene_x": -417.11,
+        "scene_z": 316.25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93724548,
+          33.41887571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Wilson Hall",
+        "model": "additions/187-Wilson-Hall.glb",
+        "asu_number": "187",
+        "abbr": "WLSN",
+        "facility_height_ft": null,
+        "rotation_ccw": 0,
+        "scene_x": -305.38,
+        "scene_z": 359.12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9360334,
+          33.41848014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Danforth Chapel",
+        "model": "additions/008-Danforth-Chapel.glb",
+        "asu_number": "008",
+        "abbr": "CHAPL",
+        "facility_height_ft": 23.49,
+        "rotation_ccw": 0,
+        "scene_x": -251.61,
+        "scene_z": 358.29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93532628,
+          33.41849663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Farmer Education Bldg.",
+        "model": "additions/006A-Farmer-Education-Bldg.glb",
+        "asu_number": "006A",
+        "abbr": "ED",
+        "facility_height_ft": 53.25,
+        "rotation_ccw": 0,
+        "scene_x": -417.79,
+        "scene_z": 404.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93724209,
+          33.41804932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Music Bldg.",
+        "model": "additions/084-Music-Bldg.glb",
+        "asu_number": "084",
+        "abbr": "MUSIC",
+        "facility_height_ft": 72.01,
+        "rotation_ccw": 0,
+        "scene_x": -584.67,
+        "scene_z": 417.35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93901491,
+          33.41803629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Education Lecture Hall",
+        "model": "additions/006C-Education-Lecture-Hall.glb",
+        "asu_number": "006C",
+        "abbr": "EDC",
+        "facility_height_ft": 25,
+        "rotation_ccw": 0,
+        "scene_x": -473.95,
+        "scene_z": 421.27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93784587,
+          33.41790177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Moeur Bldg.",
+        "model": "additions/037-Moeur-Bldg.glb",
+        "asu_number": "037",
+        "abbr": "MOEUR",
+        "facility_height_ft": 33.99,
+        "rotation_ccw": 0,
+        "scene_x": -317.91,
+        "scene_z": 416.98
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93616813,
+          33.41794044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Interdisciplinary A",
+        "model": "additions/002-Interdisciplinary-A.glb",
+        "asu_number": "002",
+        "abbr": "INTDSA",
+        "facility_height_ft": 24.67,
+        "rotation_ccw": 0,
+        "scene_x": -254.75,
+        "scene_z": 450.86
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93548911,
+          33.41763496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Interdisciplinary B",
+        "model": "additions/003-Interdisciplinary-B.glb",
+        "asu_number": "003",
+        "abbr": "INTDSB",
+        "facility_height_ft": 39.01,
+        "rotation_ccw": 0,
+        "scene_x": -260.59,
+        "scene_z": 495.44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93560558,
+          33.417233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Student Services Bldg.",
+        "model": "additions/045-Student-Services-Bldg.glb",
+        "asu_number": "045",
+        "abbr": "SSV",
+        "facility_height_ft": 47.01,
+        "rotation_ccw": 0,
+        "scene_x": -330.91,
+        "scene_z": 537.65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93623267,
+          33.41697868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Discovery Hall",
+        "model": "additions/044-Discovery-Hall.glb",
+        "asu_number": "044",
+        "abbr": "DISCVRY",
+        "facility_height_ft": 41.99,
+        "rotation_ccw": 0,
+        "scene_x": -258.05,
+        "scene_z": 580.25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93552451,
+          33.41646837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bateman Physical Sciences Center H",
+        "model": "additions/057H-Bateman-Physical-Sciences-Center-H.glb",
+        "asu_number": "057H",
+        "abbr": "PSH",
+        "facility_height_ft": 85.5,
+        "rotation_ccw": 0,
+        "scene_x": 106.1,
+        "scene_z": 6.16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93166295,
+          33.42164444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bateman Physical Sciences Center E",
+        "model": "additions/057E-Bateman-Physical-Sciences-Center-E.glb",
+        "asu_number": "057E",
+        "abbr": "PSE",
+        "facility_height_ft": 52.66,
+        "rotation_ccw": 0,
+        "scene_x": 36.45,
+        "scene_z": 8.46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93243337,
+          33.4216237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bateman Physical Sciences Center D",
+        "model": "additions/057D-Bateman-Physical-Sciences-Center-D.glb",
+        "asu_number": "057D",
+        "abbr": "PSD",
+        "facility_height_ft": 49.18,
+        "rotation_ccw": 0,
+        "scene_x": 54.14,
+        "scene_z": 36.04
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9321356,
+          33.42137504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bateman Chemical Storage Building (G)",
+        "model": "additions/057G-Bateman-Chemical-Storage-Building-G.glb",
+        "asu_number": "057G",
+        "abbr": "PSG",
+        "facility_height_ft": 21,
+        "rotation_ccw": 0,
+        "scene_x": 103.1,
+        "scene_z": 35.19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93150167,
+          33.42138274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bateman Physical Sciences Center C",
+        "model": "additions/057C-Bateman-Physical-Sciences-Center-C.glb",
+        "asu_number": "057C",
+        "abbr": "PSC",
+        "facility_height_ft": 50.66,
+        "rotation_ccw": 0,
+        "scene_x": 54.17,
+        "scene_z": 63.74
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93215683,
+          33.42114334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bateman Physical Sciences Center B",
+        "model": "additions/057B-Bateman-Physical-Sciences-Center-B.glb",
+        "asu_number": "057B",
+        "abbr": "PSB",
+        "facility_height_ft": 50.66,
+        "rotation_ccw": 0,
+        "scene_x": 53.4,
+        "scene_z": 91.29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93216513,
+          33.42084989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bateman Physical Sciences Center F",
+        "model": "additions/057F-Bateman-Physical-Sciences-Center-F.glb",
+        "asu_number": "057F",
+        "abbr": "PSF",
+        "facility_height_ft": 100.66,
+        "rotation_ccw": 0,
+        "scene_x": 115.15,
+        "scene_z": 82.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93139369,
+          33.42095433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Wexler Hall",
+        "model": "additions/057A-Wexler-Hall.glb",
+        "asu_number": "057A",
+        "abbr": "WXLR",
+        "facility_height_ft": 111.52,
+        "rotation_ccw": 0,
+        "scene_x": 54.61,
+        "scene_z": 123.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93216286,
+          33.42056937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Interdisciplinary Science and Technology Building V",
+        "model": "additions/072-Interdisciplinary-Science-and-Technology-Building-V.glb",
+        "asu_number": "072",
+        "abbr": "ISTB5",
+        "facility_height_ft": 35.01,
+        "rotation_ccw": 0,
+        "scene_x": 165.48,
+        "scene_z": 117.58
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93101382,
+          33.42079313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Goldwater Center for Science & Engineering",
+        "model": "additions/085-Goldwater-Center-for-Science-Engineering.glb",
+        "asu_number": "085",
+        "abbr": "GWC",
+        "facility_height_ft": 106,
+        "rotation_ccw": 0,
+        "scene_x": 212.7,
+        "scene_z": 91.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93046304,
+          33.42078304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Urban Systems Engineering",
+        "model": "additions/077-Urban-Systems-Engineering.glb",
+        "asu_number": "077",
+        "abbr": "USE",
+        "facility_height_ft": 29,
+        "rotation_ccw": 0,
+        "scene_x": 304.45,
+        "scene_z": 12.48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92951959,
+          33.42156039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Research Support Services 1",
+        "model": "additions/018-Research-Support-Services-1.glb",
+        "asu_number": "018",
+        "abbr": "RSS1",
+        "facility_height_ft": 21.49,
+        "rotation_ccw": 0,
+        "scene_x": 380.25,
+        "scene_z": 17.45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92866151,
+          33.4215427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Interdisciplinary Science and Technology Bldg II Support",
+        "model": "additions/054A-Interdisciplinary-Science-and-Technology-Bldg-II-Support.glb",
+        "asu_number": "054A",
+        "abbr": "054A",
+        "facility_height_ft": 25.07,
+        "rotation_ccw": 0,
+        "scene_x": 306.78,
+        "scene_z": 47.95
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92940852,
+          33.42131276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Interdisciplinary Science and Technology Building II",
+        "model": "additions/054-Interdisciplinary-Science-and-Technology-Building-II.glb",
+        "asu_number": "054",
+        "abbr": "ISTB2",
+        "facility_height_ft": 51.08,
+        "rotation_ccw": 0,
+        "scene_x": 296.2,
+        "scene_z": 76.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92958673,
+          33.42101391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Psychology North",
+        "model": "additions/031A-Psychology-North.glb",
+        "asu_number": "031A",
+        "abbr": "PSYN",
+        "facility_height_ft": 45.01,
+        "rotation_ccw": 0,
+        "scene_x": 297.28,
+        "scene_z": 118.52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9295537,
+          33.42063143
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tyler Street Parking Structure (McAllister & Tyler)",
+        "model": "additions/P02-Tyler-Street-Parking-Structure-McAllister-Tyler.glb",
+        "asu_number": "P02",
+        "abbr": "PS2",
+        "facility_height_ft": 35.01,
+        "rotation_ccw": 0,
+        "scene_x": 425.39,
+        "scene_z": 109.38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92824075,
+          33.42071378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Life Sciences Center C",
+        "model": "additions/056C-Life-Sciences-Center-C.glb",
+        "asu_number": "056C",
+        "abbr": "LSC",
+        "facility_height_ft": 83.33,
+        "rotation_ccw": 0,
+        "scene_x": -92.98,
+        "scene_z": 189.31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93374969,
+          33.41999317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Life Sciences Center A",
+        "model": "additions/056A-Life-Sciences-Center-A.glb",
+        "asu_number": "056A",
+        "abbr": "LSA",
+        "facility_height_ft": 49.41,
+        "rotation_ccw": 0,
+        "scene_x": -35.54,
+        "scene_z": 198.42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93314288,
+          33.41987492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Life Sciences Center B-Animal Care",
+        "model": "additions/056B-Life-Sciences-Center-B-Animal-Care.glb",
+        "asu_number": "056B",
+        "abbr": "LSB",
+        "facility_height_ft": 37.57,
+        "rotation_ccw": 0,
+        "scene_x": -53.57,
+        "scene_z": 241.55
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93336897,
+          33.41961228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Life Sciences Center D-Aquatic Terrestrial",
+        "model": "additions/056D-Life-Sciences-Center-D-Aquatic-Terrestrial.glb",
+        "asu_number": "056D",
+        "abbr": "LSD",
+        "facility_height_ft": 26.18,
+        "rotation_ccw": 0,
+        "scene_x": -23.64,
+        "scene_z": 241.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9331762,
+          33.41955149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Life Sciences Tower E-Wing",
+        "model": "additions/056E-Life-Sciences-Tower-E-Wing.glb",
+        "asu_number": "056E",
+        "abbr": "LSE",
+        "facility_height_ft": 160.99,
+        "rotation_ccw": 0,
+        "scene_x": -99.09,
+        "scene_z": 242.41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93381542,
+          33.41951435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Central Plant",
+        "model": "additions/015-Central-Plant.glb",
+        "asu_number": "015",
+        "abbr": "CP",
+        "facility_height_ft": 45.01,
+        "rotation_ccw": 0,
+        "scene_x": -74.18,
+        "scene_z": 289.96
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93354762,
+          33.41908564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Murdock Lecture Hall",
+        "model": "additions/021-Murdock-Lecture-Hall.glb",
+        "asu_number": "021",
+        "abbr": "MUR",
+        "facility_height_ft": 39.99,
+        "rotation_ccw": 0,
+        "scene_x": -38.35,
+        "scene_z": 340.64
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93314084,
+          33.41862874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Engineering Center G",
+        "model": "additions/053G-Engineering-Center-G.glb",
+        "asu_number": "053G",
+        "abbr": "ECG",
+        "facility_height_ft": 50.16,
+        "rotation_ccw": 0,
+        "scene_x": 59.53,
+        "scene_z": 186.98
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93208843,
+          33.42001416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Engineering Center F",
+        "model": "additions/053F-Engineering-Center-F.glb",
+        "asu_number": "053F",
+        "abbr": "ECF",
+        "facility_height_ft": 14.99,
+        "rotation_ccw": 0,
+        "scene_x": 51.9,
+        "scene_z": 224.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93219194,
+          33.4196723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Engineering Center E",
+        "model": "additions/053E-Engineering-Center-E.glb",
+        "asu_number": "053E",
+        "abbr": "ECE",
+        "facility_height_ft": 14.99,
+        "rotation_ccw": 0,
+        "scene_x": 55.58,
+        "scene_z": 244
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93215238,
+          33.41950003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Engineering Center D",
+        "model": "additions/053D-Engineering-Center-D.glb",
+        "asu_number": "053D",
+        "abbr": "ECD",
+        "facility_height_ft": 14.99,
+        "rotation_ccw": 0,
+        "scene_x": 50.83,
+        "scene_z": 264.55
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93220353,
+          33.41931475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Engineering Center C",
+        "model": "additions/053C-Engineering-Center-C.glb",
+        "asu_number": "053C",
+        "abbr": "ECC",
+        "facility_height_ft": 14.99,
+        "rotation_ccw": 0,
+        "scene_x": 52.39,
+        "scene_z": 284.35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93218671,
+          33.41913622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Engineering Center B",
+        "model": "additions/053B-Engineering-Center-B.glb",
+        "asu_number": "053B",
+        "abbr": "ECB",
+        "facility_height_ft": 14.99,
+        "rotation_ccw": 0,
+        "scene_x": 51.08,
+        "scene_z": 304.16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93220082,
+          33.41895762
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Engineering Center Annex",
+        "model": "additions/140-Engineering-Center-Annex.glb",
+        "asu_number": "140",
+        "abbr": "ECANX",
+        "facility_height_ft": 24.02,
+        "rotation_ccw": 0,
+        "scene_x": 36.03,
+        "scene_z": 321.04
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93233038,
+          33.41880543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Engineering Center A",
+        "model": "additions/053A-Engineering-Center-A.glb",
+        "asu_number": "053A",
+        "abbr": "ECA",
+        "facility_height_ft": 35.99,
+        "rotation_ccw": 0,
+        "scene_x": 51.33,
+        "scene_z": 342.62
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93219812,
+          33.41868302
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Engineering Research Center",
+        "model": "additions/063-Engineering-Research-Center.glb",
+        "asu_number": "063",
+        "abbr": "ENGRC",
+        "facility_height_ft": 116.01,
+        "rotation_ccw": 0,
+        "scene_x": 124.18,
+        "scene_z": 210.77
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93140406,
+          33.41979965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Noble Science Library",
+        "model": "additions/047-Noble-Science-Library.glb",
+        "asu_number": "047",
+        "abbr": "NOBLE",
+        "facility_height_ft": 58.6,
+        "rotation_ccw": 0,
+        "scene_x": 199.63,
+        "scene_z": 199.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93064659,
+          33.41992924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Interdisciplinary Science and Technology Building I",
+        "model": "additions/108-Interdisciplinary-Science-and-Technology-Building-I.glb",
+        "asu_number": "108",
+        "abbr": "ISTB1",
+        "facility_height_ft": 85.99,
+        "rotation_ccw": 0,
+        "scene_x": 126.41,
+        "scene_z": 312.18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93139081,
+          33.41884925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Schwada Classroom Office Bldg.",
+        "model": "additions/055-Schwada-Classroom-Office-Bldg.glb",
+        "asu_number": "055",
+        "abbr": "SCOB",
+        "facility_height_ft": 50.98,
+        "rotation_ccw": 0,
+        "scene_x": 201.47,
+        "scene_z": 300.84
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93058381,
+          33.41898758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Psychology Bldg.",
+        "model": "additions/013-Psychology-Bldg.glb",
+        "asu_number": "013",
+        "abbr": "PSY",
+        "facility_height_ft": 45.01,
+        "rotation_ccw": 0,
+        "scene_x": 297.73,
+        "scene_z": 202.19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92954886,
+          33.41987698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Biodesign Institute Bldg B",
+        "model": "additions/104B-Biodesign-Institute-Bldg-B.glb",
+        "asu_number": "104B",
+        "abbr": "BDB",
+        "facility_height_ft": 77.99,
+        "rotation_ccw": 0,
+        "scene_x": 401.21,
+        "scene_z": 221.64
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92839324,
+          33.41970168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Biodesign Institute Bldg A",
+        "model": "additions/104A-Biodesign-Institute-Bldg-A.glb",
+        "asu_number": "104A",
+        "abbr": "BDA",
+        "facility_height_ft": 77.99,
+        "rotation_ccw": 0,
+        "scene_x": 402.2,
+        "scene_z": 298.36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92835025,
+          33.41900998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Skyspace Ramada",
+        "model": "additions/X62-Skyspace-Ramada.glb",
+        "asu_number": "X62",
+        "abbr": "X62",
+        "facility_height_ft": null,
+        "rotation_ccw": 0,
+        "scene_x": 515.49,
+        "scene_z": 259.95
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92720742,
+          33.41935627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Interdisciplinary Science and Technology Building 4",
+        "model": "additions/075-Interdisciplinary-Science-and-Technology-Building-4.glb",
+        "asu_number": "075",
+        "abbr": "ISTB4",
+        "facility_height_ft": 154.49,
+        "rotation_ccw": 0,
+        "scene_x": 402.83,
+        "scene_z": 414.58
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9283865,
+          33.41801619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rural Road Parking Structure (Rural Road)",
+        "model": "additions/P04-Rural-Road-Parking-Structure-Rural-Road.glb",
+        "asu_number": "P04",
+        "abbr": "PS4",
+        "facility_height_ft": 37.01,
+        "rotation_ccw": 0,
+        "scene_x": 513.97,
+        "scene_z": 440.47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92722383,
+          33.4176565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Combined Heat and Power Facility",
+        "model": "additions/135-Combined-Heat-and-Power-Facility.glb",
+        "asu_number": "135",
+        "abbr": "CHPF",
+        "facility_height_ft": 52.99,
+        "rotation_ccw": 0,
+        "scene_x": 403.57,
+        "scene_z": 525.59
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92841081,
+          33.41696121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sun Devil Hall",
+        "model": "additions/036-Sun-Devil-Hall.glb",
+        "asu_number": "036",
+        "abbr": "SDH",
+        "facility_height_ft": 54.49,
+        "rotation_ccw": 0,
+        "scene_x": -35.39,
+        "scene_z": 428.25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93309827,
+          33.41780273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bookstore",
+        "model": "additions/039-Bookstore.glb",
+        "asu_number": "039",
+        "abbr": "BKSTR",
+        "facility_height_ft": 24.67,
+        "rotation_ccw": 0,
+        "scene_x": 93.23,
+        "scene_z": 429.13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93183361,
+          33.41778585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bulldog Hall",
+        "model": "additions/041-Bulldog-Hall.glb",
+        "asu_number": "041",
+        "abbr": "BDH",
+        "facility_height_ft": 28.51,
+        "rotation_ccw": 0,
+        "scene_x": 182.89,
+        "scene_z": 421.05
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93078359,
+          33.41790374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Armstrong Hall",
+        "model": "additions/043-Armstrong-Hall.glb",
+        "asu_number": "043",
+        "abbr": "ARM",
+        "facility_height_ft": 27.59,
+        "rotation_ccw": 0,
+        "scene_x": 307.87,
+        "scene_z": 428.47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92943981,
+          33.41783682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ross-Blakley Hall",
+        "model": "additions/143-Ross-Blakley-Hall.glb",
+        "asu_number": "143",
+        "abbr": "RBHL",
+        "facility_height_ft": 60.01,
+        "rotation_ccw": 0,
+        "scene_x": 289.03,
+        "scene_z": 507.55
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92964233,
+          33.41712386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "McCord Hall",
+        "model": "additions/040D-McCord-Hall.glb",
+        "asu_number": "040D",
+        "abbr": "MCRD",
+        "facility_height_ft": 70.01,
+        "rotation_ccw": 0,
+        "scene_x": -43.71,
+        "scene_z": 550.19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93325219,
+          33.41673938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Business Administration",
+        "model": "additions/040-Business-Administration.glb",
+        "asu_number": "040",
+        "abbr": "BA",
+        "facility_height_ft": 56,
+        "rotation_ccw": 0,
+        "scene_x": -163.62,
+        "scene_z": 564.39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93450923,
+          33.41662043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Business Administration C Wing",
+        "model": "additions/040C-Business-Administration-C-Wing.glb",
+        "asu_number": "040C",
+        "abbr": "BAC",
+        "facility_height_ft": 100,
+        "rotation_ccw": 45,
+        "scene_x": -102.46,
+        "scene_z": 571.42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93384093,
+          33.416548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Best Hall A",
+        "model": "additions/038A-Best-Hall-A.glb",
+        "asu_number": "038A",
+        "abbr": "MB",
+        "facility_height_ft": 29.49,
+        "rotation_ccw": 0,
+        "scene_x": -317.96,
+        "scene_z": 642.58
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93612569,
+          33.41590637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Best Hall C",
+        "model": "additions/038C-Best-Hall-C.glb",
+        "asu_number": "038C",
+        "abbr": "MB",
+        "facility_height_ft": 50,
+        "rotation_ccw": 0,
+        "scene_x": -317.73,
+        "scene_z": 669.38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93605874,
+          33.41566479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Best Hall B",
+        "model": "additions/038B-Best-Hall-B.glb",
+        "asu_number": "038B",
+        "abbr": "MB",
+        "facility_height_ft": 29.49,
+        "rotation_ccw": 0,
+        "scene_x": -317.68,
+        "scene_z": 696.83
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93612266,
+          33.41541724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Irish Hall B (Northwest)",
+        "model": "additions/026B-Irish-Hall-B-Northwest.glb",
+        "asu_number": "026B",
+        "abbr": "IRISH",
+        "facility_height_ft": 23.49,
+        "rotation_ccw": 0,
+        "scene_x": -264.02,
+        "scene_z": 641.55
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93555653,
+          33.41591571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Irish Hall A (Academic Offices)",
+        "model": "additions/026A-Irish-Hall-A-Academic-Offices.glb",
+        "asu_number": "026A",
+        "abbr": "IRISH",
+        "facility_height_ft": 23.49,
+        "rotation_ccw": 0,
+        "scene_x": -231.71,
+        "scene_z": 668.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93524139,
+          33.41567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Irish Hall C (Southwest)",
+        "model": "additions/026C-Irish-Hall-C-Southwest.glb",
+        "asu_number": "026C",
+        "abbr": "IRISH",
+        "facility_height_ft": 23.49,
+        "rotation_ccw": 0,
+        "scene_x": -264,
+        "scene_z": 696.05
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93555624,
+          33.41542428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hayden Hall East",
+        "model": "additions/014E-Hayden-Hall-East.glb",
+        "asu_number": "014E",
+        "abbr": "HHE",
+        "facility_height_ft": 33.99,
+        "rotation_ccw": 0,
+        "scene_x": -246.18,
+        "scene_z": 719.23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93538622,
+          33.41521529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hayden Hall West",
+        "model": "additions/014W-Hayden-Hall-West.glb",
+        "asu_number": "014W",
+        "abbr": "HHW",
+        "facility_height_ft": 33.99,
+        "rotation_ccw": 0,
+        "scene_x": -312.93,
+        "scene_z": 723.52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93611463,
+          33.41517662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hayden Hall",
+        "model": "additions/014-Hayden-Hall.glb",
+        "asu_number": "014",
+        "abbr": "HAYDN",
+        "facility_height_ft": 35.01,
+        "rotation_ccw": 0,
+        "scene_x": -279.05,
+        "scene_z": 741.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93575038,
+          33.41501087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Apache Blvd. Parking Structure (Apache & College)",
+        "model": "additions/P01-Apache-Blvd-Parking-Structure-Apache-College.glb",
+        "asu_number": "P01",
+        "abbr": "PS1",
+        "facility_height_ft": 27,
+        "rotation_ccw": 0,
+        "scene_x": -126.33,
+        "scene_z": 688.51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93402233,
+          33.41548331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sun Devil Fitness Complex",
+        "model": "additions/046-Sun-Devil-Fitness-Complex.glb",
+        "asu_number": "046",
+        "abbr": "SDFCT",
+        "facility_height_ft": 47.83,
+        "rotation_ccw": 0,
+        "scene_x": 66.17,
+        "scene_z": 694.44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93242563,
+          33.41544785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hav- Mohave Hall (A Wing)",
+        "model": "additions/160A-Hav-Mohave-Hall-A-Wing.glb",
+        "asu_number": "160A",
+        "abbr": "MVHAL",
+        "facility_height_ft": 77.33,
+        "rotation_ccw": 0,
+        "scene_x": 297.76,
+        "scene_z": 638.88
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92960224,
+          33.41578652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hav- Arroyo Hall (B Wing)",
+        "model": "additions/160B-Hav-Arroyo-Hall-B-Wing.glb",
+        "asu_number": "160B",
+        "abbr": "ARHAL",
+        "facility_height_ft": 47.24,
+        "rotation_ccw": 0,
+        "scene_x": 306.22,
+        "scene_z": 686.54
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92945755,
+          33.41551002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hav- Jojoba Hall (C Wing)",
+        "model": "additions/160C-Hav-Jojoba-Hall-C-Wing.glb",
+        "asu_number": "160C",
+        "abbr": "JOBA",
+        "facility_height_ft": 47.24,
+        "rotation_ccw": 0,
+        "scene_x": 306.56,
+        "scene_z": 730.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92945388,
+          33.41513351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hav- Chuparosa Hall (D Wing)",
+        "model": "additions/160D-Hav-Chuparosa-Hall-D-Wing.glb",
+        "asu_number": "160D",
+        "abbr": "CHUPA",
+        "facility_height_ft": 47.24,
+        "rotation_ccw": 0,
+        "scene_x": 251.37,
+        "scene_z": 734.71
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93000429,
+          33.41510276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hav- Acacia Hall (E Wing)",
+        "model": "additions/160E-Hav-Acacia-Hall-E-Wing.glb",
+        "asu_number": "160E",
+        "abbr": "ACACI",
+        "facility_height_ft": 47.24,
+        "rotation_ccw": 0,
+        "scene_x": 250.84,
+        "scene_z": 689.66
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93005301,
+          33.41534671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hav- Mesquite Hall (F Wing)",
+        "model": "additions/163A-Hav-Mesquite-Hall-F-Wing.glb",
+        "asu_number": "163A",
+        "abbr": "MSHAL",
+        "facility_height_ft": 77.33,
+        "rotation_ccw": 0,
+        "scene_x": 359.63,
+        "scene_z": 613.37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92888328,
+          33.41623288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hav- Verbena Hall (G Wing)",
+        "model": "additions/163B-Hav-Verbena-Hall-G-Wing.glb",
+        "asu_number": "163B",
+        "abbr": "VBHAL",
+        "facility_height_ft": 47.24,
+        "rotation_ccw": 0,
+        "scene_x": 405.07,
+        "scene_z": 607.93
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92839471,
+          33.4162368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hav- Acourtia Hall (H Wing)",
+        "model": "additions/163C-Hav-Acourtia-Hall-H-Wing.glb",
+        "asu_number": "163C",
+        "abbr": "ACHAL",
+        "facility_height_ft": 47.24,
+        "rotation_ccw": 0,
+        "scene_x": 477.13,
+        "scene_z": 601.12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92760916,
+          33.41628021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barrett College Sage Hall",
+        "model": "additions/173A-Barrett-College-Sage-Hall.glb",
+        "asu_number": "173A",
+        "abbr": "SGHAL",
+        "facility_height_ft": 55.31,
+        "rotation_ccw": 0,
+        "scene_x": 408.91,
+        "scene_z": 677.93
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92835342,
+          33.41551557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barrett College Agave Hall",
+        "model": "additions/173B-Barrett-College-Agave-Hall.glb",
+        "asu_number": "173B",
+        "abbr": "AGVHAL",
+        "facility_height_ft": 75.33,
+        "rotation_ccw": 0,
+        "scene_x": 394.66,
+        "scene_z": 723.88
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92850665,
+          33.41520941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barrett College Cereus Hall",
+        "model": "additions/173C-Barrett-College-Cereus-Hall.glb",
+        "asu_number": "173C",
+        "abbr": "CERHAL",
+        "facility_height_ft": 75.33,
+        "rotation_ccw": 0,
+        "scene_x": 485.12,
+        "scene_z": 723.33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.927534,
+          33.41517836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barrett College Cottonwood Hall",
+        "model": "additions/173D-Barrett-College-Cottonwood-Hall.glb",
+        "asu_number": "173D",
+        "abbr": "CWHAL",
+        "facility_height_ft": 65.32,
+        "rotation_ccw": 0,
+        "scene_x": 540.61,
+        "scene_z": 717.41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92693739,
+          33.41524074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barrett College Juniper Hall",
+        "model": "additions/173E-Barrett-College-Juniper-Hall.glb",
+        "asu_number": "173E",
+        "abbr": "JNHAL",
+        "facility_height_ft": 65.32,
+        "rotation_ccw": 0,
+        "scene_x": 568.74,
+        "scene_z": 692.94
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92663487,
+          33.41556956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barrett College Rosewood Hall",
+        "model": "additions/173F-Barrett-College-Rosewood-Hall.glb",
+        "asu_number": "173F",
+        "abbr": "RWHAL",
+        "facility_height_ft": 48,
+        "rotation_ccw": 0,
+        "scene_x": 569.65,
+        "scene_z": 603.29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92665737,
+          33.41626969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barrett College Willow Hall",
+        "model": "additions/173G-Barrett-College-Willow-Hall.glb",
+        "asu_number": "173G",
+        "abbr": "WILOHAL",
+        "facility_height_ft": 55.31,
+        "rotation_ccw": 0,
+        "scene_x": 543.05,
+        "scene_z": 601.89
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92691114,
+          33.41627323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barrett College Honors Hall",
+        "model": "additions/173H-Barrett-College-Honors-Hall.glb",
+        "asu_number": "173H",
+        "abbr": "HONHAL",
+        "facility_height_ft": 24.34,
+        "rotation_ccw": 0,
+        "scene_x": 499.61,
+        "scene_z": 657.58
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92737818,
+          33.4157441
+        ]
+      }
+    }
+  ]
+}

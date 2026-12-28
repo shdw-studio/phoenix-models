@@ -1,0 +1,15 @@
+
+
+Derived geographic data and model geometry in this collection are provided under ODbL 1.0. Retain attribution and the derived source data when redistributing. The source package is included. The viewer includes Three.js under its MIT license in Catalogue/THREE-LICENSE.txt.
+
+© OpenStreetMap contributors, Arizona extract via Geofabrik
+https://www.openstreetmap.org/copyright
+https://download.geofabrik.de/north-america/us/arizona.html
+© Overture Maps Foundation, buildings, including OpenStreetMap, Microsoft ML Buildings and Esri Community Maps as recorded per structure
+https://overturemaps.org/attribution/
+https://opendatacommons.org/licenses/odbl/1-0/
+USGS 3DEP, AZ Maricopa Pinal 2020
+https://registry.opendata.aws/usgs-lidar/
+USDA National Agriculture Imagery Program, 2025 aerial color samples and five illustrative traces
+https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip
+Area names, projection, geographic limits and source inputs follow the local Living Phoenix city files. The project height and roof routines were used to sample local data. No imagery is bundled.

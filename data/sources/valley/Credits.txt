@@ -1,0 +1,21 @@
+Living Phoenix • Valley model library
+
+The supplied five collections were Phoenix Valley 15, ASU Tempe Expanded, Phoenix Infrastructure (vehicle-free revision), Phoenix Junctions and Valley Atlas. The original layouts, model specifications and source credits are documented in 11-Reference.
+
+Downtown anchor points and contextual massing derive from the November 2026 Phoenix Explorer local extract of Overture Maps buildings, including OpenStreetMap contributions.
+© Overture Maps Foundation and © OpenStreetMap contributors.
+The derived downtown data in anchors.json, massing.json and corresponding reference points is available under the Open Database License 1.0.
+https://overturemaps.org/attribution/
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+ASU facilities
+https://fdm-apps.asu.edu/UFRM/FDS/
+https://gis.m.asu.edu/portal/sharing/rest/content/items/e1046befe8d64852a8277ea550f35dbf/data
+
+Arizona Department of Transportation
+https://azdot.gov/adot-blog/understanding-all-valley-freeway-nicknames
+
+The offline viewer uses Three.js. Its licence is in Catalogue/THREE-LICENSE.txt. Additional architectural references are listed under 11-Reference/Valley-Atlas/references.md.
+
+JX-19 to JX-38 are additional procedural illustrations. Selected design references from ADOT and Valley Metro are listed in 11-Reference/Junctions-19-38/README.txt.

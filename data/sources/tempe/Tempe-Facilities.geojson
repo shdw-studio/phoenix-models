@@ -1,0 +1,2831 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932582,
+          33.426425
+        ]
+      },
+      "properties": {
+        "code": "059",
+        "name": "Mountain America Stadium",
+        "path": "Buildings/059-mountain-america-stadium.glb",
+        "category": "Retained",
+        "model": "mountain-america-stadium",
+        "triangles": 28315
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.931006,
+          33.424508
+        ]
+      },
+      "properties": {
+        "code": "069",
+        "name": "Desert Financial Arena",
+        "path": "Buildings/069-desert-financial-arena.glb",
+        "category": "Refined",
+        "model": "desert-financial-arena",
+        "triangles": 9378
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.928489,
+          33.426631
+        ]
+      },
+      "properties": {
+        "code": "185",
+        "name": "Mullett Arena",
+        "path": "Buildings/185-mullett-arena.glb",
+        "category": "Retained",
+        "model": "mullett-arena",
+        "triangles": 5948
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932378,
+          33.417841
+        ]
+      },
+      "properties": {
+        "code": "136",
+        "name": "Creativity Commons",
+        "path": "Buildings/136-creativity-commons.glb",
+        "category": "Rebuilt",
+        "model": "creativity-commons",
+        "triangles": 3612
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.934648,
+          33.419025
+        ]
+      },
+      "properties": {
+        "code": "010",
+        "name": "Hayden Library",
+        "path": "Buildings/010-hayden-library.glb",
+        "category": "Rebuilt",
+        "model": "hayden-library",
+        "triangles": 5994
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.934379,
+          33.417731
+        ]
+      },
+      "properties": {
+        "code": "035",
+        "name": "Memorial Union",
+        "path": "Buildings/035-memorial-union.glb",
+        "category": "Rebuilt",
+        "model": "memorial-union",
+        "triangles": 2230
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933726,
+          33.418646
+        ]
+      },
+      "properties": {
+        "code": "169",
+        "name": "Student Pavilion",
+        "path": "Buildings/169-student-pavilion.glb",
+        "category": "Rebuilt",
+        "model": "student-pavilion",
+        "triangles": 3970
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.927105,
+          33.421523
+        ]
+      },
+      "properties": {
+        "code": "079",
+        "name": "Walton Center for Planetary Health",
+        "path": "Buildings/079-walton-center.glb",
+        "category": "Rebuilt",
+        "model": "walton-center",
+        "triangles": 6707
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.927356,
+          33.41999
+        ]
+      },
+      "properties": {
+        "code": "104C",
+        "name": "Biodesign Institute C",
+        "path": "Buildings/104C-biodesign-c.glb",
+        "category": "Rebuilt",
+        "model": "biodesign-c",
+        "triangles": 2866
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.937306,
+          33.419531
+        ]
+      },
+      "properties": {
+        "code": "065",
+        "name": "Lattie F. Coor Hall",
+        "path": "Buildings/065-coor-hall.glb",
+        "category": "Rebuilt",
+        "model": "coor-hall",
+        "triangles": 6538
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.930105,
+          33.422486
+        ]
+      },
+      "properties": {
+        "code": "061",
+        "name": "Manzanita Hall",
+        "path": "Buildings/061-manzanita-hall.glb",
+        "category": "Rebuilt",
+        "model": "manzanita-hall",
+        "triangles": 10889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.938211,
+          33.418671
+        ]
+      },
+      "properties": {
+        "code": "048",
+        "name": "ASU Art Museum, Nelson Fine Arts Center",
+        "path": "Buildings/048-nelson-fine-arts-center.glb",
+        "category": "Rebuilt",
+        "model": "nelson-fine-arts-center",
+        "triangles": 1538
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.938035,
+          33.416227
+        ]
+      },
+      "properties": {
+        "code": "001",
+        "name": "Grady Gammage Memorial Auditorium",
+        "path": "Buildings/001-asu-gammage.glb",
+        "category": "Refined",
+        "model": "asu-gammage",
+        "triangles": 23520
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933967,
+          33.420583
+        ]
+      },
+      "properties": {
+        "code": "032",
+        "name": "Old Main",
+        "path": "Buildings/032-asu-old-main.glb",
+        "category": "Refined",
+        "model": "asu-old-main",
+        "triangles": 9954
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932939,
+          33.425348
+        ]
+      },
+      "properties": {
+        "code": "059B",
+        "name": "Carson Student Athlete Center",
+        "path": "Buildings/059b-carson-student-athlete-center.glb",
+        "category": "Roof update",
+        "model": "059b-carson-student-athlete-center",
+        "triangles": 1911
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.928024,
+          33.42715
+        ]
+      },
+      "properties": {
+        "code": "185A",
+        "name": "Mullett Arena Locker Annex",
+        "path": "Buildings/185a-locker-annex.glb",
+        "category": "Retained",
+        "model": "185a-locker-annex",
+        "triangles": 316
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.928733,
+          33.425515
+        ]
+      },
+      "properties": {
+        "code": "P07",
+        "name": "Packard Drive Parking Structure",
+        "path": "Buildings/p07-packard-drive-parking-structure.glb",
+        "category": "Retained",
+        "model": "p07-packard-drive-parking-structure",
+        "triangles": 3720
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.927605,
+          33.425272
+        ]
+      },
+      "properties": {
+        "code": "096",
+        "name": "Whiteman Tennis Center",
+        "path": "Buildings/096-whiteman-tennis-center.glb",
+        "category": "Retained",
+        "model": "096-whiteman-tennis-center",
+        "triangles": 344
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.927664,
+          33.424828
+        ]
+      },
+      "properties": {
+        "code": "096A",
+        "name": "Robson Family Player Facility",
+        "path": "Buildings/096a-robson-family-player-facility.glb",
+        "category": "Roof update",
+        "model": "096a-robson-family-player-facility",
+        "triangles": 138
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935951,
+          33.425136
+        ]
+      },
+      "properties": {
+        "code": "142",
+        "name": "University Towers",
+        "path": "Buildings/142-university-towers.glb",
+        "category": "Roof update",
+        "model": "142-university-towers",
+        "triangles": 1984
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.936127,
+          33.424733
+        ]
+      },
+      "properties": {
+        "code": "P06",
+        "name": "University Towers Parking Structure",
+        "path": "Buildings/p06-university-towers-parking-structure-towers.glb",
+        "category": "Retained",
+        "model": "p06-university-towers-parking-structure-towers",
+        "triangles": 2292
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932919,
+          33.424102
+        ]
+      },
+      "properties": {
+        "code": "P05",
+        "name": "Stadium Parking Structure",
+        "path": "Buildings/p05-stadium-parking-structure-veterans-way.glb",
+        "category": "Retained",
+        "model": "p05-stadium-parking-structure-veterans-way",
+        "triangles": 3168
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.934175,
+          33.423818
+        ]
+      },
+      "properties": {
+        "code": "071",
+        "name": "Mona Plummer Aquatic Complex",
+        "path": "Buildings/071-mona-plummer-aquatic-complex.glb",
+        "category": "Retained",
+        "model": "071-mona-plummer-aquatic-complex",
+        "triangles": 652
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.934724,
+          33.423865
+        ]
+      },
+      "properties": {
+        "code": "060",
+        "name": "The Annex",
+        "path": "Buildings/060-the-annex.glb",
+        "category": "Retained",
+        "model": "060-the-annex",
+        "triangles": 172
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932003,
+          33.423733
+        ]
+      },
+      "properties": {
+        "code": "181",
+        "name": "Northern Chiller Plant",
+        "path": "Buildings/181-northern-chiller-plant.glb",
+        "category": "Roof update",
+        "model": "181-northern-chiller-plant",
+        "triangles": 180
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.939511,
+          33.423599
+        ]
+      },
+      "properties": {
+        "code": "R10A",
+        "name": "Bank of America at the Brickyard",
+        "path": "Buildings/r10a-bank-of-america-at-the-brickyard.glb",
+        "category": "Roof update",
+        "model": "r10a-bank-of-america-at-the-brickyard",
+        "triangles": 1951
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.938945,
+          33.423493
+        ]
+      },
+      "properties": {
+        "code": "R10B",
+        "name": "Artisan Court at the Brickyard",
+        "path": "Buildings/r10b-artisan-court-at-the-brickyard.glb",
+        "category": "Retained",
+        "model": "r10b-artisan-court-at-the-brickyard",
+        "triangles": 448
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.938748,
+          33.424012
+        ]
+      },
+      "properties": {
+        "code": "R10C",
+        "name": "Orchidhouse at the Brickyard",
+        "path": "Buildings/r10c-orchidhouse-at-the-brickyard.glb",
+        "category": "Roof update",
+        "model": "r10c-orchidhouse-at-the-brickyard",
+        "triangles": 2948
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93559,
+          33.423532
+        ]
+      },
+      "properties": {
+        "code": "178",
+        "name": "Helmick Center",
+        "path": "Buildings/178-helmick-center.glb",
+        "category": "Roof update",
+        "model": "178-helmick-center",
+        "triangles": 2959
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93645,
+          33.423517
+        ]
+      },
+      "properties": {
+        "code": "141A",
+        "name": "Harrington-Birchett House",
+        "path": "Buildings/141a-harrington-birchett-house.glb",
+        "category": "Roof update",
+        "model": "141a-harrington-birchett-house",
+        "triangles": 114
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933316,
+          33.42337
+        ]
+      },
+      "properties": {
+        "code": "162A",
+        "name": "Tooker House A",
+        "path": "Buildings/162a-tooker-house-a.glb",
+        "category": "Roof update",
+        "model": "162a-tooker-house-a",
+        "triangles": 960
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932838,
+          33.423187
+        ]
+      },
+      "properties": {
+        "code": "162B",
+        "name": "Tooker House B",
+        "path": "Buildings/162b-tooker-house-b.glb",
+        "category": "Roof update",
+        "model": "162b-tooker-house-b",
+        "triangles": 2315
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93226,
+          33.423205
+        ]
+      },
+      "properties": {
+        "code": "162D",
+        "name": "Tooker House Dining",
+        "path": "Buildings/162d-tooker-house-dining.glb",
+        "category": "Roof update",
+        "model": "162d-tooker-house-dining",
+        "triangles": 1875
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932371,
+          33.423011
+        ]
+      },
+      "properties": {
+        "code": "162C",
+        "name": "Tooker House C",
+        "path": "Buildings/162c-tooker-house-c.glb",
+        "category": "Roof update",
+        "model": "162c-tooker-house-c",
+        "triangles": 922
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.934301,
+          33.423016
+        ]
+      },
+      "properties": {
+        "code": "RP01",
+        "name": "Fulton Center Parking Structure",
+        "path": "Buildings/rp01-fulton-center-parking-structure.glb",
+        "category": "Retained",
+        "model": "rp01-fulton-center-parking-structure",
+        "triangles": 1260
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.934466,
+          33.422269
+        ]
+      },
+      "properties": {
+        "code": "R11",
+        "name": "Fulton Center",
+        "path": "Buildings/r11-fulton-center.glb",
+        "category": "Retained",
+        "model": "r11-fulton-center",
+        "triangles": 1564
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.927039,
+          33.422975
+        ]
+      },
+      "properties": {
+        "code": "R99",
+        "name": "777 Tower at Novus",
+        "path": "Buildings/r99-777-tower-at-novus.glb",
+        "category": "Roof update",
+        "model": "r99-777-tower-at-novus",
+        "triangles": 1212
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.928552,
+          33.422878
+        ]
+      },
+      "properties": {
+        "code": "P08",
+        "name": "Novus Parking Structure",
+        "path": "Buildings/p08-novus-parking-structure.glb",
+        "category": "Retained",
+        "model": "p08-novus-parking-structure",
+        "triangles": 1132
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9313,
+          33.422866
+        ]
+      },
+      "properties": {
+        "code": "151",
+        "name": "San Pablo Residence Hall",
+        "path": "Buildings/151-san-pablo-residence-hall.glb",
+        "category": "Roof update",
+        "model": "151-san-pablo-residence-hall",
+        "triangles": 1448
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93058,
+          33.422843
+        ]
+      },
+      "properties": {
+        "code": "103",
+        "name": "Manzy Cafe",
+        "path": "Buildings/103-manzy-cafe.glb",
+        "category": "Retained",
+        "model": "103-manzy-cafe",
+        "triangles": 172
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.931346,
+          33.422446
+        ]
+      },
+      "properties": {
+        "code": "151A",
+        "name": "San Pablo Residence Hall Classroom",
+        "path": "Buildings/151a-san-pablo-residence-hall-classroom.glb",
+        "category": "Roof update",
+        "model": "151a-san-pablo-residence-hall-classroom",
+        "triangles": 80
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932035,
+          33.42249
+        ]
+      },
+      "properties": {
+        "code": "051F",
+        "name": "Palo Verde East",
+        "path": "Buildings/051f-palo-verde-east-f.glb",
+        "category": "Roof update",
+        "model": "051f-palo-verde-east-f",
+        "triangles": 1337
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933589,
+          33.422473
+        ]
+      },
+      "properties": {
+        "code": "051G",
+        "name": "Palo Verde West",
+        "path": "Buildings/051g-palo-verde-west-g.glb",
+        "category": "Roof update",
+        "model": "051g-palo-verde-west-g",
+        "triangles": 1326
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.938608,
+          33.42126
+        ]
+      },
+      "properties": {
+        "code": "R78",
+        "name": "ASU at Mirabella",
+        "path": "Buildings/r78-asu-at-mirabella.glb",
+        "category": "Roof update",
+        "model": "r78-asu-at-mirabella",
+        "triangles": 5216
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.937076,
+          33.421535
+        ]
+      },
+      "properties": {
+        "code": "127",
+        "name": "Design North",
+        "path": "Buildings/127-design-north.glb",
+        "category": "Roof update",
+        "model": "127-design-north",
+        "triangles": 1601
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.937091,
+          33.421022
+        ]
+      },
+      "properties": {
+        "code": "088",
+        "name": "Design South",
+        "path": "Buildings/088-design-south.glb",
+        "category": "Retained",
+        "model": "088-design-south",
+        "triangles": 504
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.937809,
+          33.420939
+        ]
+      },
+      "properties": {
+        "code": "094",
+        "name": "Art Warehouse",
+        "path": "Buildings/094-art-warehouse.glb",
+        "category": "Roof update",
+        "model": "094-art-warehouse",
+        "triangles": 257
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.936286,
+          33.421027
+        ]
+      },
+      "properties": {
+        "code": "017",
+        "name": "Center for Family Studies",
+        "path": "Buildings/017-center-for-family-studies.glb",
+        "category": "Roof update",
+        "model": "017-center-for-family-studies",
+        "triangles": 317
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935576,
+          33.421042
+        ]
+      },
+      "properties": {
+        "code": "016",
+        "name": "Cowden Family Resources Building",
+        "path": "Buildings/016-cowden-family-resources-bldg.glb",
+        "category": "Roof update",
+        "model": "016-cowden-family-resources-bldg",
+        "triangles": 305
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935326,
+          33.421514
+        ]
+      },
+      "properties": {
+        "code": "007",
+        "name": "Interdisciplinary Science and Technology Building 10",
+        "path": "Buildings/007-interdisciplinary-science-and-technology-building-10.glb",
+        "category": "Retained",
+        "model": "007-interdisciplinary-science-and-technology-building-10",
+        "triangles": 848
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.934541,
+          33.420933
+        ]
+      },
+      "properties": {
+        "code": "012",
+        "name": "Durham Hall",
+        "path": "Buildings/012-durham-hall.glb",
+        "category": "Roof update",
+        "model": "012-durham-hall",
+        "triangles": 4204
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933548,
+          33.420965
+        ]
+      },
+      "properties": {
+        "code": "011",
+        "name": "University Club",
+        "path": "Buildings/011-university-club.glb",
+        "category": "Roof update",
+        "model": "011-university-club",
+        "triangles": 174
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933015,
+          33.421354
+        ]
+      },
+      "properties": {
+        "code": "025",
+        "name": "Health Service",
+        "path": "Buildings/025-health-service.glb",
+        "category": "Roof update",
+        "model": "025-health-service",
+        "triangles": 993
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933041,
+          33.420544
+        ]
+      },
+      "properties": {
+        "code": "042",
+        "name": "Piper Writers House",
+        "path": "Buildings/042-piper-writers-house.glb",
+        "category": "Roof update",
+        "model": "042-piper-writers-house",
+        "triangles": 306
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935494,
+          33.420583
+        ]
+      },
+      "properties": {
+        "code": "004",
+        "name": "School of Human Evolution and Social Change",
+        "path": "Buildings/004-school-of-human-evolution-and-social-change.glb",
+        "category": "Roof update",
+        "model": "004-school-of-human-evolution-and-social-change",
+        "triangles": 524
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.936401,
+          33.420547
+        ]
+      },
+      "properties": {
+        "code": "027",
+        "name": "Lyceum Theatre",
+        "path": "Buildings/027-lyceum-theatre.glb",
+        "category": "Roof update",
+        "model": "027-lyceum-theatre",
+        "triangles": 611
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93734,
+          33.420504
+        ]
+      },
+      "properties": {
+        "code": "087",
+        "name": "Art Building",
+        "path": "Buildings/087-art-bldg.glb",
+        "category": "Roof update",
+        "model": "087-art-bldg",
+        "triangles": 536
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.936903,
+          33.42032
+        ]
+      },
+      "properties": {
+        "code": "086",
+        "name": "Neeb Hall",
+        "path": "Buildings/086-neeb-hall.glb",
+        "category": "Roof update",
+        "model": "086-neeb-hall",
+        "triangles": 304
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.937774,
+          33.420203
+        ]
+      },
+      "properties": {
+        "code": "P03",
+        "name": "Myrtle Avenue Parking Structure",
+        "path": "Buildings/p03-myrtle-avenue-parking-structure.glb",
+        "category": "Retained",
+        "model": "p03-myrtle-avenue-parking-structure",
+        "triangles": 984
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.936137,
+          33.420122
+        ]
+      },
+      "properties": {
+        "code": "033",
+        "name": "Matthews Hall",
+        "path": "Buildings/033-matthews-hall.glb",
+        "category": "Roof update",
+        "model": "033-matthews-hall",
+        "triangles": 430
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935478,
+          33.419939
+        ]
+      },
+      "properties": {
+        "code": "034",
+        "name": "Matthews Center",
+        "path": "Buildings/034-matthews-center.glb",
+        "category": "Roof update",
+        "model": "034-matthews-center",
+        "triangles": 852
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.934491,
+          33.41993
+        ]
+      },
+      "properties": {
+        "code": "005",
+        "name": "Social Sciences Building",
+        "path": "Buildings/005-social-sciences-bldg.glb",
+        "category": "Roof update",
+        "model": "005-social-sciences-bldg",
+        "triangles": 180
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.938501,
+          33.419798
+        ]
+      },
+      "properties": {
+        "code": "189",
+        "name": "Mill Avenue Student Housing",
+        "path": "Buildings/189-mill-avenue-student-housing.glb",
+        "category": "Roof update",
+        "model": "189-mill-avenue-student-housing",
+        "triangles": 2770
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.939594,
+          33.419802
+        ]
+      },
+      "properties": {
+        "code": "188",
+        "name": "University Gateway Building",
+        "path": "Buildings/188-university-gateway-building.glb",
+        "category": "Roof update",
+        "model": "188-university-gateway-building",
+        "triangles": 630
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93688,
+          33.419884
+        ]
+      },
+      "properties": {
+        "code": "024A",
+        "name": "Stauffer Communication Arts A",
+        "path": "Buildings/024a-stauffer-communication-arts-a.glb",
+        "category": "Roof update",
+        "model": "024a-stauffer-communication-arts-a",
+        "triangles": 982
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.937275,
+          33.419837
+        ]
+      },
+      "properties": {
+        "code": "024B",
+        "name": "Stauffer Communication Arts B",
+        "path": "Buildings/024b-stauffer-communication-arts-b.glb",
+        "category": "Roof update",
+        "model": "024b-stauffer-communication-arts-b",
+        "triangles": 328
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.936098,
+          33.419677
+        ]
+      },
+      "properties": {
+        "code": "028",
+        "name": "McClintock Hall",
+        "path": "Buildings/028-mcclintock-hall.glb",
+        "category": "Roof update",
+        "model": "028-mcclintock-hall",
+        "triangles": 1181
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935861,
+          33.419111
+        ]
+      },
+      "properties": {
+        "code": "049",
+        "name": "West Hall",
+        "path": "Buildings/049-west-hall.glb",
+        "category": "Roof update",
+        "model": "049-west-hall",
+        "triangles": 779
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93619,
+          33.419109
+        ]
+      },
+      "properties": {
+        "code": "009",
+        "name": "Dixie Gammage Hall",
+        "path": "Buildings/009-dixie-gammage-hall.glb",
+        "category": "Roof update",
+        "model": "009-dixie-gammage-hall",
+        "triangles": 390
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.937255,
+          33.418883
+        ]
+      },
+      "properties": {
+        "code": "006B",
+        "name": "Payne Hall",
+        "path": "Buildings/006b-payne-hall.glb",
+        "category": "Roof update",
+        "model": "006b-payne-hall",
+        "triangles": 648
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.936047,
+          33.418491
+        ]
+      },
+      "properties": {
+        "code": "187",
+        "name": "Wilson Hall",
+        "path": "Buildings/187-wilson-hall.glb",
+        "category": "Roof update",
+        "model": "187-wilson-hall",
+        "triangles": 5597
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935325,
+          33.418512
+        ]
+      },
+      "properties": {
+        "code": "008",
+        "name": "Danforth Chapel",
+        "path": "Buildings/008-danforth-chapel.glb",
+        "category": "Retained",
+        "model": "008-danforth-chapel",
+        "triangles": 162
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.937253,
+          33.418058
+        ]
+      },
+      "properties": {
+        "code": "006A",
+        "name": "Farmer Education Building",
+        "path": "Buildings/006a-farmer-education-bldg.glb",
+        "category": "Roof update",
+        "model": "006a-farmer-education-bldg",
+        "triangles": 710
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.938989,
+          33.418064
+        ]
+      },
+      "properties": {
+        "code": "084",
+        "name": "Music Building",
+        "path": "Buildings/084-music-bldg.glb",
+        "category": "Roof update",
+        "model": "084-music-bldg",
+        "triangles": 1760
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.937856,
+          33.41794
+        ]
+      },
+      "properties": {
+        "code": "006C",
+        "name": "Education Lecture Hall",
+        "path": "Buildings/006c-education-lecture-hall.glb",
+        "category": "Roof update",
+        "model": "006c-education-lecture-hall",
+        "triangles": 150
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.936175,
+          33.417947
+        ]
+      },
+      "properties": {
+        "code": "037",
+        "name": "Moeur Building",
+        "path": "Buildings/037-moeur-bldg.glb",
+        "category": "Roof update",
+        "model": "037-moeur-bldg",
+        "triangles": 506
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935501,
+          33.41762
+        ]
+      },
+      "properties": {
+        "code": "002",
+        "name": "Interdisciplinary A",
+        "path": "Buildings/002-interdisciplinary-a.glb",
+        "category": "Roof update",
+        "model": "002-interdisciplinary-a",
+        "triangles": 283
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935634,
+          33.417222
+        ]
+      },
+      "properties": {
+        "code": "003",
+        "name": "Interdisciplinary B",
+        "path": "Buildings/003-interdisciplinary-b.glb",
+        "category": "Retained",
+        "model": "003-interdisciplinary-b",
+        "triangles": 360
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.936228,
+          33.416988
+        ]
+      },
+      "properties": {
+        "code": "045",
+        "name": "Student Services Building",
+        "path": "Buildings/045-student-services-bldg.glb",
+        "category": "Roof update",
+        "model": "045-student-services-bldg",
+        "triangles": 781
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935533,
+          33.416476
+        ]
+      },
+      "properties": {
+        "code": "044",
+        "name": "Discovery Hall",
+        "path": "Buildings/044-discovery-hall.glb",
+        "category": "Roof update",
+        "model": "044-discovery-hall",
+        "triangles": 695
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.931422,
+          33.421648
+        ]
+      },
+      "properties": {
+        "code": "057H",
+        "name": "Bateman Physical Sciences Center H",
+        "path": "Buildings/057h-bateman-physical-sciences-center-h.glb",
+        "category": "Roof update",
+        "model": "057h-bateman-physical-sciences-center-h",
+        "triangles": 1290
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932199,
+          33.421638
+        ]
+      },
+      "properties": {
+        "code": "057E",
+        "name": "Bateman Physical Sciences Center E",
+        "path": "Buildings/057e-bateman-physical-sciences-center-e.glb",
+        "category": "Roof update",
+        "model": "057e-bateman-physical-sciences-center-e",
+        "triangles": 3593
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932168,
+          33.421357
+        ]
+      },
+      "properties": {
+        "code": "057D",
+        "name": "Bateman Physical Sciences Center D",
+        "path": "Buildings/057d-bateman-physical-sciences-center-d.glb",
+        "category": "Roof update",
+        "model": "057d-bateman-physical-sciences-center-d",
+        "triangles": 750
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.931494,
+          33.421394
+        ]
+      },
+      "properties": {
+        "code": "057G",
+        "name": "Bateman Physical Sciences Center G, Chemical Storage",
+        "path": "Buildings/057g-bateman-chemical-storage-building-g.glb",
+        "category": "Roof update",
+        "model": "057g-bateman-chemical-storage-building-g",
+        "triangles": 189
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932172,
+          33.42107
+        ]
+      },
+      "properties": {
+        "code": "057C",
+        "name": "Bateman Physical Sciences Center C",
+        "path": "Buildings/057c-bateman-physical-sciences-center-c.glb",
+        "category": "Roof update",
+        "model": "057c-bateman-physical-sciences-center-c",
+        "triangles": 1002
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932157,
+          33.42083
+        ]
+      },
+      "properties": {
+        "code": "057B",
+        "name": "Bateman Physical Sciences Center B",
+        "path": "Buildings/057b-bateman-physical-sciences-center-b.glb",
+        "category": "Roof update",
+        "model": "057b-bateman-physical-sciences-center-b",
+        "triangles": 476
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.931398,
+          33.420979
+        ]
+      },
+      "properties": {
+        "code": "057F",
+        "name": "Bateman Physical Sciences Center F",
+        "path": "Buildings/057f-bateman-physical-sciences-center-f.glb",
+        "category": "Roof update",
+        "model": "057f-bateman-physical-sciences-center-f",
+        "triangles": 2176
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932182,
+          33.420594
+        ]
+      },
+      "properties": {
+        "code": "057A",
+        "name": "Wexler Hall",
+        "path": "Buildings/057a-wexler-hall.glb",
+        "category": "Roof update",
+        "model": "057a-wexler-hall",
+        "triangles": 2081
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.931023,
+          33.420769
+        ]
+      },
+      "properties": {
+        "code": "072",
+        "name": "Interdisciplinary Science and Technology Building V",
+        "path": "Buildings/072-interdisciplinary-science-and-technology-building-v.glb",
+        "category": "Roof update",
+        "model": "072-interdisciplinary-science-and-technology-building-v",
+        "triangles": 1922
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.930474,
+          33.420793
+        ]
+      },
+      "properties": {
+        "code": "085",
+        "name": "Goldwater Center for Science & Engineering",
+        "path": "Buildings/085-goldwater-center-for-science-engineering.glb",
+        "category": "Roof update",
+        "model": "085-goldwater-center-for-science-engineering",
+        "triangles": 2603
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.929531,
+          33.421576
+        ]
+      },
+      "properties": {
+        "code": "077",
+        "name": "Urban Systems Engineering",
+        "path": "Buildings/077-urban-systems-engineering.glb",
+        "category": "Roof update",
+        "model": "077-urban-systems-engineering",
+        "triangles": 900
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.928692,
+          33.421557
+        ]
+      },
+      "properties": {
+        "code": "018",
+        "name": "Research Support Services 1",
+        "path": "Buildings/018-research-support-services-1.glb",
+        "category": "Retained",
+        "model": "018-research-support-services-1",
+        "triangles": 240
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.929411,
+          33.421328
+        ]
+      },
+      "properties": {
+        "code": "054A",
+        "name": "Interdisciplinary Science and Technology Building II Support",
+        "path": "Buildings/054a-interdisciplinary-science-and-technology-bldg-ii-support.glb",
+        "category": "Roof update",
+        "model": "054a-interdisciplinary-science-and-technology-bldg-ii-support",
+        "triangles": 66
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.929595,
+          33.421038
+        ]
+      },
+      "properties": {
+        "code": "054",
+        "name": "Interdisciplinary Science and Technology Building II",
+        "path": "Buildings/054-interdisciplinary-science-and-technology-building-ii.glb",
+        "category": "Roof update",
+        "model": "054-interdisciplinary-science-and-technology-building-ii",
+        "triangles": 534
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92957,
+          33.420643
+        ]
+      },
+      "properties": {
+        "code": "031A",
+        "name": "Psychology North",
+        "path": "Buildings/031a-psychology-north.glb",
+        "category": "Retained",
+        "model": "031a-psychology-north",
+        "triangles": 348
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.928253,
+          33.42073
+        ]
+      },
+      "properties": {
+        "code": "P02",
+        "name": "Tyler Street Parking Structure",
+        "path": "Buildings/p02-tyler-street-parking-structure-mcallister-tyler.glb",
+        "category": "Retained",
+        "model": "p02-tyler-street-parking-structure-mcallister-tyler",
+        "triangles": 2808
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93375,
+          33.420015
+        ]
+      },
+      "properties": {
+        "code": "056C",
+        "name": "Life Sciences Center C",
+        "path": "Buildings/056c-life-sciences-center-c.glb",
+        "category": "Roof update",
+        "model": "056c-life-sciences-center-c",
+        "triangles": 628
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93317,
+          33.419883
+        ]
+      },
+      "properties": {
+        "code": "056A",
+        "name": "Life Sciences Center A",
+        "path": "Buildings/056a-life-sciences-center-a.glb",
+        "category": "Roof update",
+        "model": "056a-life-sciences-center-a",
+        "triangles": 1423
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933375,
+          33.419624
+        ]
+      },
+      "properties": {
+        "code": "056B",
+        "name": "Life Sciences Center B, Animal Care",
+        "path": "Buildings/056b-life-sciences-center-b-animal-care.glb",
+        "category": "Roof update",
+        "model": "056b-life-sciences-center-b-animal-care",
+        "triangles": 482
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933159,
+          33.419559
+        ]
+      },
+      "properties": {
+        "code": "056D",
+        "name": "Life Sciences Center D, Aquatic and Terrestrial",
+        "path": "Buildings/056d-life-sciences-center-d-aquatic-terrestrial.glb",
+        "category": "Retained",
+        "model": "056d-life-sciences-center-d-aquatic-terrestrial",
+        "triangles": 40
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933837,
+          33.419525
+        ]
+      },
+      "properties": {
+        "code": "056E",
+        "name": "Life Sciences Tower (E Wing)",
+        "path": "Buildings/056e-life-sciences-tower-e-wing.glb",
+        "category": "Roof update",
+        "model": "056e-life-sciences-tower-e-wing",
+        "triangles": 2693
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933561,
+          33.419094
+        ]
+      },
+      "properties": {
+        "code": "015",
+        "name": "Central Plant",
+        "path": "Buildings/015-central-plant.glb",
+        "category": "Retained",
+        "model": "015-central-plant",
+        "triangles": 696
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933158,
+          33.418637
+        ]
+      },
+      "properties": {
+        "code": "021",
+        "name": "Murdock Lecture Hall",
+        "path": "Buildings/021-murdock-lecture-hall.glb",
+        "category": "Roof update",
+        "model": "021-murdock-lecture-hall",
+        "triangles": 991
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932097,
+          33.420001
+        ]
+      },
+      "properties": {
+        "code": "053G",
+        "name": "Engineering Center G",
+        "path": "Buildings/053g-engineering-center-g.glb",
+        "category": "Roof update",
+        "model": "053g-engineering-center-g",
+        "triangles": 1496
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932208,
+          33.419683
+        ]
+      },
+      "properties": {
+        "code": "053F",
+        "name": "Engineering Center F",
+        "path": "Buildings/053f-engineering-center-f.glb",
+        "category": "Roof update",
+        "model": "053f-engineering-center-f",
+        "triangles": 580
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932166,
+          33.419512
+        ]
+      },
+      "properties": {
+        "code": "053E",
+        "name": "Engineering Center E",
+        "path": "Buildings/053e-engineering-center-e.glb",
+        "category": "Retained",
+        "model": "053e-engineering-center-e",
+        "triangles": 336
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932207,
+          33.419333
+        ]
+      },
+      "properties": {
+        "code": "053D",
+        "name": "Engineering Center D",
+        "path": "Buildings/053d-engineering-center-d.glb",
+        "category": "Retained",
+        "model": "053d-engineering-center-d",
+        "triangles": 336
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932175,
+          33.419146
+        ]
+      },
+      "properties": {
+        "code": "053C",
+        "name": "Engineering Center C",
+        "path": "Buildings/053c-engineering-center-c.glb",
+        "category": "Retained",
+        "model": "053c-engineering-center-c",
+        "triangles": 336
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932219,
+          33.418974
+        ]
+      },
+      "properties": {
+        "code": "053B",
+        "name": "Engineering Center B",
+        "path": "Buildings/053b-engineering-center-b.glb",
+        "category": "Retained",
+        "model": "053b-engineering-center-b",
+        "triangles": 336
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932341,
+          33.418831
+        ]
+      },
+      "properties": {
+        "code": "140",
+        "name": "Engineering Center Annex",
+        "path": "Buildings/140-engineering-center-annex.glb",
+        "category": "Retained",
+        "model": "140-engineering-center-annex",
+        "triangles": 436
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932173,
+          33.418699
+        ]
+      },
+      "properties": {
+        "code": "053A",
+        "name": "Engineering Center A",
+        "path": "Buildings/053a-engineering-center-a.glb",
+        "category": "Roof update",
+        "model": "053a-engineering-center-a",
+        "triangles": 1094
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.931425,
+          33.419807
+        ]
+      },
+      "properties": {
+        "code": "063",
+        "name": "Engineering Research Center",
+        "path": "Buildings/063-engineering-research-center.glb",
+        "category": "Roof update",
+        "model": "063-engineering-research-center",
+        "triangles": 1964
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.930656,
+          33.419947
+        ]
+      },
+      "properties": {
+        "code": "047",
+        "name": "Noble Science Library",
+        "path": "Buildings/047-noble-science-library.glb",
+        "category": "Retained",
+        "model": "047-noble-science-library",
+        "triangles": 1112
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.931406,
+          33.418877
+        ]
+      },
+      "properties": {
+        "code": "108",
+        "name": "Interdisciplinary Science and Technology Building I",
+        "path": "Buildings/108-interdisciplinary-science-and-technology-building-i.glb",
+        "category": "Roof update",
+        "model": "108-interdisciplinary-science-and-technology-building-i",
+        "triangles": 2998
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93059,
+          33.41906
+        ]
+      },
+      "properties": {
+        "code": "055",
+        "name": "Schwada Classroom Office Building",
+        "path": "Buildings/055-schwada-classroom-office-bldg.glb",
+        "category": "Roof update",
+        "model": "055-schwada-classroom-office-bldg",
+        "triangles": 1313
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.929559,
+          33.419886
+        ]
+      },
+      "properties": {
+        "code": "013",
+        "name": "Psychology Building",
+        "path": "Buildings/013-psychology-bldg.glb",
+        "category": "Roof update",
+        "model": "013-psychology-bldg",
+        "triangles": 970
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.928375,
+          33.419718
+        ]
+      },
+      "properties": {
+        "code": "104B",
+        "name": "Biodesign Institute Building B",
+        "path": "Buildings/104b-biodesign-institute-bldg-b.glb",
+        "category": "Roof update",
+        "model": "104b-biodesign-institute-bldg-b",
+        "triangles": 2685
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.928348,
+          33.419033
+        ]
+      },
+      "properties": {
+        "code": "104A",
+        "name": "Biodesign Institute Building A",
+        "path": "Buildings/104a-biodesign-institute-bldg-a.glb",
+        "category": "Roof update",
+        "model": "104a-biodesign-institute-bldg-a",
+        "triangles": 2385
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.927221,
+          33.419361
+        ]
+      },
+      "properties": {
+        "code": "X62",
+        "name": "Skyspace Ramada",
+        "path": "Buildings/x62-skyspace-ramada.glb",
+        "category": "Retained",
+        "model": "x62-skyspace-ramada",
+        "triangles": 132
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.928377,
+          33.418024
+        ]
+      },
+      "properties": {
+        "code": "075",
+        "name": "Interdisciplinary Science and Technology Building 4",
+        "path": "Buildings/075-interdisciplinary-science-and-technology-building-4.glb",
+        "category": "Retained",
+        "model": "075-interdisciplinary-science-and-technology-building-4",
+        "triangles": 2100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.927228,
+          33.417675
+        ]
+      },
+      "properties": {
+        "code": "P04",
+        "name": "Rural Road Parking Structure",
+        "path": "Buildings/p04-rural-road-parking-structure-rural-road.glb",
+        "category": "Retained",
+        "model": "p04-rural-road-parking-structure-rural-road",
+        "triangles": 5928
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.928425,
+          33.416969
+        ]
+      },
+      "properties": {
+        "code": "135",
+        "name": "Combined Heat and Power Facility",
+        "path": "Buildings/135-combined-heat-and-power-facility.glb",
+        "category": "Retained",
+        "model": "135-combined-heat-and-power-facility",
+        "triangles": 760
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933108,
+          33.417817
+        ]
+      },
+      "properties": {
+        "code": "036",
+        "name": "Sun Devil Hall",
+        "path": "Buildings/036-sun-devil-hall.glb",
+        "category": "Roof update",
+        "model": "036-sun-devil-hall",
+        "triangles": 987
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.931844,
+          33.417797
+        ]
+      },
+      "properties": {
+        "code": "039",
+        "name": "Bookstore",
+        "path": "Buildings/039-bookstore.glb",
+        "category": "Roof update",
+        "model": "039-bookstore",
+        "triangles": 1050
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.930789,
+          33.41786
+        ]
+      },
+      "properties": {
+        "code": "041",
+        "name": "Bulldog Hall",
+        "path": "Buildings/041-bulldog-hall.glb",
+        "category": "Roof update",
+        "model": "041-bulldog-hall",
+        "triangles": 476
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.929442,
+          33.417842
+        ]
+      },
+      "properties": {
+        "code": "043",
+        "name": "Armstrong Hall",
+        "path": "Buildings/043-armstrong-hall.glb",
+        "category": "Roof update",
+        "model": "043-armstrong-hall",
+        "triangles": 1480
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.929652,
+          33.417127
+        ]
+      },
+      "properties": {
+        "code": "143",
+        "name": "Ross-Blakley Hall",
+        "path": "Buildings/143-ross-blakley-hall.glb",
+        "category": "Roof update",
+        "model": "143-ross-blakley-hall",
+        "triangles": 1559
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933235,
+          33.41675
+        ]
+      },
+      "properties": {
+        "code": "040D",
+        "name": "McCord Hall",
+        "path": "Buildings/040d-mccord-hall.glb",
+        "category": "Roof update",
+        "model": "040d-mccord-hall",
+        "triangles": 2696
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.934518,
+          33.416627
+        ]
+      },
+      "properties": {
+        "code": "040",
+        "name": "Business Administration",
+        "path": "Buildings/040-business-administration.glb",
+        "category": "Roof update",
+        "model": "040-business-administration",
+        "triangles": 1026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933851,
+          33.41655
+        ]
+      },
+      "properties": {
+        "code": "040C",
+        "name": "Business Administration C Wing",
+        "path": "Buildings/040c-business-administration-c-wing.glb",
+        "category": "Roof update",
+        "model": "040c-business-administration-c-wing",
+        "triangles": 664
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.936118,
+          33.415913
+        ]
+      },
+      "properties": {
+        "code": "038A",
+        "name": "Best Hall A",
+        "path": "Buildings/038a-best-hall-a.glb",
+        "category": "Roof update",
+        "model": "038a-best-hall-a",
+        "triangles": 318
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.936049,
+          33.41567
+        ]
+      },
+      "properties": {
+        "code": "038C",
+        "name": "Best Hall C",
+        "path": "Buildings/038c-best-hall-c.glb",
+        "category": "Roof update",
+        "model": "038c-best-hall-c",
+        "triangles": 678
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.936115,
+          33.415424
+        ]
+      },
+      "properties": {
+        "code": "038B",
+        "name": "Best Hall B",
+        "path": "Buildings/038b-best-hall-b.glb",
+        "category": "Roof update",
+        "model": "038b-best-hall-b",
+        "triangles": 318
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93555,
+          33.415918
+        ]
+      },
+      "properties": {
+        "code": "026B",
+        "name": "Irish Hall B",
+        "path": "Buildings/026b-irish-hall-b-northwest.glb",
+        "category": "Retained",
+        "model": "026b-irish-hall-b-northwest",
+        "triangles": 328
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935235,
+          33.415678
+        ]
+      },
+      "properties": {
+        "code": "026A",
+        "name": "Irish Hall A",
+        "path": "Buildings/026a-irish-hall-a-academic-offices.glb",
+        "category": "Roof update",
+        "model": "026a-irish-hall-a-academic-offices",
+        "triangles": 220
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935546,
+          33.415429
+        ]
+      },
+      "properties": {
+        "code": "026C",
+        "name": "Irish Hall C",
+        "path": "Buildings/026c-irish-hall-c-southwest.glb",
+        "category": "Roof update",
+        "model": "026c-irish-hall-c-southwest",
+        "triangles": 366
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935373,
+          33.41522
+        ]
+      },
+      "properties": {
+        "code": "014E",
+        "name": "Hayden Hall East",
+        "path": "Buildings/014e-hayden-hall-east.glb",
+        "category": "Roof update",
+        "model": "014e-hayden-hall-east",
+        "triangles": 458
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.936122,
+          33.415183
+        ]
+      },
+      "properties": {
+        "code": "014W",
+        "name": "Hayden Hall West",
+        "path": "Buildings/014w-hayden-hall-west.glb",
+        "category": "Roof update",
+        "model": "014w-hayden-hall-west",
+        "triangles": 680
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935736,
+          33.41503
+        ]
+      },
+      "properties": {
+        "code": "014",
+        "name": "Hayden Hall",
+        "path": "Buildings/014-hayden-hall.glb",
+        "category": "Roof update",
+        "model": "014-hayden-hall",
+        "triangles": 460
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93403,
+          33.415491
+        ]
+      },
+      "properties": {
+        "code": "P01",
+        "name": "Apache Boulevard Parking Structure",
+        "path": "Buildings/p01-apache-blvd-parking-structure-apache-college.glb",
+        "category": "Retained",
+        "model": "p01-apache-blvd-parking-structure-apache-college",
+        "triangles": 5484
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.931987,
+          33.415429
+        ]
+      },
+      "properties": {
+        "code": "046",
+        "name": "Sun Devil Fitness Complex",
+        "path": "Buildings/046-sun-devil-fitness-complex.glb",
+        "category": "Roof update",
+        "model": "046-sun-devil-fitness-complex",
+        "triangles": 4693
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.929617,
+          33.415801
+        ]
+      },
+      "properties": {
+        "code": "160A",
+        "name": "Mohave Hall, Hassayampa Academic Village",
+        "path": "Buildings/160a-hav-mohave-hall-a-wing.glb",
+        "category": "Roof update",
+        "model": "160a-hav-mohave-hall-a-wing",
+        "triangles": 749
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.929477,
+          33.415525
+        ]
+      },
+      "properties": {
+        "code": "160B",
+        "name": "Arroyo Hall, Hassayampa Academic Village",
+        "path": "Buildings/160b-hav-arroyo-hall-b-wing.glb",
+        "category": "Roof update",
+        "model": "160b-hav-arroyo-hall-b-wing",
+        "triangles": 623
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.929473,
+          33.41515
+        ]
+      },
+      "properties": {
+        "code": "160C",
+        "name": "Jojoba Hall, Hassayampa Academic Village",
+        "path": "Buildings/160c-hav-jojoba-hall-c-wing.glb",
+        "category": "Roof update",
+        "model": "160c-hav-jojoba-hall-c-wing",
+        "triangles": 566
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93002,
+          33.415044
+        ]
+      },
+      "properties": {
+        "code": "160D",
+        "name": "Chuparosa Hall, Hassayampa Academic Village",
+        "path": "Buildings/160d-hav-chuparosa-hall-d-wing.glb",
+        "category": "Roof update",
+        "model": "160d-hav-chuparosa-hall-d-wing",
+        "triangles": 614
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.930069,
+          33.415363
+        ]
+      },
+      "properties": {
+        "code": "160E",
+        "name": "Acacia Hall, Hassayampa Academic Village",
+        "path": "Buildings/160e-hav-acacia-hall-e-wing.glb",
+        "category": "Roof update",
+        "model": "160e-hav-acacia-hall-e-wing",
+        "triangles": 600
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.928863,
+          33.416248
+        ]
+      },
+      "properties": {
+        "code": "163A",
+        "name": "Mesquite Hall, Hassayampa Academic Village",
+        "path": "Buildings/163a-hav-mesquite-hall-f-wing.glb",
+        "category": "Roof update",
+        "model": "163a-hav-mesquite-hall-f-wing",
+        "triangles": 706
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.928409,
+          33.416249
+        ]
+      },
+      "properties": {
+        "code": "163B",
+        "name": "Verbena Hall, Hassayampa Academic Village",
+        "path": "Buildings/163b-hav-verbena-hall-g-wing.glb",
+        "category": "Roof update",
+        "model": "163b-hav-verbena-hall-g-wing",
+        "triangles": 1322
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.927639,
+          33.41625
+        ]
+      },
+      "properties": {
+        "code": "163C",
+        "name": "Acourtia Hall, Hassayampa Academic Village",
+        "path": "Buildings/163c-hav-acourtia-hall-h-wing.glb",
+        "category": "Roof update",
+        "model": "163c-hav-acourtia-hall-h-wing",
+        "triangles": 1611
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.928364,
+          33.415554
+        ]
+      },
+      "properties": {
+        "code": "173A",
+        "name": "Sage Hall, Barrett Honors College",
+        "path": "Buildings/173a-barrett-college-sage-hall.glb",
+        "category": "Roof update",
+        "model": "173a-barrett-college-sage-hall",
+        "triangles": 862
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.928532,
+          33.41522
+        ]
+      },
+      "properties": {
+        "code": "173B",
+        "name": "Agave Hall, Barrett Honors College",
+        "path": "Buildings/173b-barrett-college-agave-hall.glb",
+        "category": "Roof update",
+        "model": "173b-barrett-college-agave-hall",
+        "triangles": 1613
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.927552,
+          33.415192
+        ]
+      },
+      "properties": {
+        "code": "173C",
+        "name": "Cereus Hall, Barrett Honors College",
+        "path": "Buildings/173c-barrett-college-cereus-hall.glb",
+        "category": "Roof update",
+        "model": "173c-barrett-college-cereus-hall",
+        "triangles": 1459
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92696,
+          33.415253
+        ]
+      },
+      "properties": {
+        "code": "173D",
+        "name": "Cottonwood Hall, Barrett Honors College",
+        "path": "Buildings/173d-barrett-college-cottonwood-hall.glb",
+        "category": "Roof update",
+        "model": "173d-barrett-college-cottonwood-hall",
+        "triangles": 1070
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.926635,
+          33.415614
+        ]
+      },
+      "properties": {
+        "code": "173E",
+        "name": "Juniper Hall, Barrett Honors College",
+        "path": "Buildings/173e-barrett-college-juniper-hall.glb",
+        "category": "Roof update",
+        "model": "173e-barrett-college-juniper-hall",
+        "triangles": 1129
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.926696,
+          33.416315
+        ]
+      },
+      "properties": {
+        "code": "173F",
+        "name": "Rosewood Hall, Barrett Honors College",
+        "path": "Buildings/173f-barrett-college-rosewood-hall.glb",
+        "category": "Roof update",
+        "model": "173f-barrett-college-rosewood-hall",
+        "triangles": 1092
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92695,
+          33.416275
+        ]
+      },
+      "properties": {
+        "code": "173G",
+        "name": "Willow Hall, Barrett Honors College",
+        "path": "Buildings/173g-barrett-college-willow-hall.glb",
+        "category": "Roof update",
+        "model": "173g-barrett-college-willow-hall",
+        "triangles": 663
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.927391,
+          33.415728
+        ]
+      },
+      "properties": {
+        "code": "173H",
+        "name": "Honors Hall, Barrett Honors College",
+        "path": "Buildings/173h-barrett-college-honors-hall.glb",
+        "category": "Roof update",
+        "model": "173h-barrett-college-honors-hall",
+        "triangles": 1033
+      }
+    }
+  ]
+}

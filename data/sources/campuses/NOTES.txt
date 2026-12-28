@@ -1,0 +1,10 @@
+
+
+* ASU facilities inventory, 20 November 2026 snapshot. https://fdm-apps.asu.edu/UFRM/FDS/
+* ASU SkySong site plan. https://enpdb27vr3w.exactdn.com/wp-content/uploads/sites/10/2022/06/SkySong-IZ-Site-Map-1.pdf#page=3
+* Living Phoenix local map, landmark records, tree inventory and aerial and laser data catalogs. No aerial photographs are embedded.
+* © Overture Maps Foundation, including OpenStreetMap contributors, Microsoft and Esri. https://docs.overturemaps.org/attribution/ and https://docs.overturemaps.org/guides/buildings/
+* © OpenStreetMap contributors, Arizona extract via Geofabrik. https://www.openstreetmap.org/copyright and https://download.geofabrik.de/north-america/us/arizona.html. Map databases are subject to ODbL 1.0. https://opendatacommons.org/licenses/odbl/1-0/
+* USGS 3DEP, Maricopa and Pinal county laser survey, catalogued by Living Phoenix as 2020. https://registry.opendata.aws/usgs-lidar/
+* USDA National Agriculture Imagery Program, Arizona 2025, as catalogued in the local map. https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip
+* Three.js is included under the MIT license. See Three-LICENSE.txt.
