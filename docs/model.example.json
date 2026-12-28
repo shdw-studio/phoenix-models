@@ -1,0 +1,14 @@
+{
+  "id": "mesa-example-hall",
+  "name": "Example Hall",
+  "city": "Mesa",
+  "category": "Civic",
+  "tier": "building",
+  "author": "Your public credit",
+  "at": [33.415, -111.832],
+  "units": "m",
+  "axes": "east-up-south",
+  "license": "CC-BY-4.0",
+  "sources": "https://example.org/replace-with-your-process-notes",
+  "accuracy": "Example only. Replace coordinates and explain measured and estimated dimensions."
+}
